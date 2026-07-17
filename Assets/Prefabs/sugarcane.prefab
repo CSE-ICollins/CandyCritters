@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2517370649515373553
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.1355705
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_Name
+      value: sugarcane
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -9050462734167352064}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3353167752548479003}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1467171050541391308}
+  m_SourcePrefab: {fileID: 100100000, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+--- !u!1 &3327622004958727840 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+  m_PrefabInstance: {fileID: 2517370649515373553}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &-9050462734167352064
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3327622004958727840}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 1
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 1
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.05, y: 0.05, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3353167752548479003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3327622004958727840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d3484bd208d4a84e9c7e7a18da25191, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Defender
+  unitName: Sugarcane
+  unitType: 1
+  health: 100
+  sugarProductionAmount: 25
+  productionInterval: 15
+--- !u!114 &-1467171050541391308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3327622004958727840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce285c04e67f4d459513e3feb539dd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Sugarcane
+  sugarCubePrefab: {fileID: 7785439866620788099, guid: feb2a3c253275cf44b710ce92aa9e29e, type: 3}
+  generationInterval: 10
+  tossForceUp: 3
+  tossForceSide: 2

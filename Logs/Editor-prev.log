@@ -1,0 +1,450 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.2f1 (eb73d3b415a1) revision 15430611'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur" at "2026-07-17T03:41:18.3950619Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16003 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-17T03:41:18Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Unity.exe
+-projectpath
+C:\Users\kgtur\CandyCrittersTester
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-kgtur
+-hubSessionId
+c431f7b4-7229-40ce-9fd3-3489536b6faf
+-accessToken
+T2P4YQ-GWtkf3GkUPIEJJDTDLFfJZHHuQmlVxPK3BrM002f
+Successfully changed project path to: C:\Users\kgtur\CandyCrittersTester
+C:/Users/kgtur/CandyCrittersTester
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [11716]  Target information:
+
+Player connection [11716]  * "[IP] 192.168.88.21 [Port] 55505 [Flags] 2 [Guid] 2120983832 [EditorId] 2120983832 [Version] 1048832 [Id] WindowsEditor(7,Katies_Laptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11716] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11716] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-22608" after 0.5 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-kgtur"
+[Licensing::IpcConnector] LicenseClient-kgtur channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2" at "2026-07-17T03:41:20.3855772Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 31088, path: "C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              9190cab168ea45dba07c5ee75882f518
+  Correlation Id:          f103eaacb863ce8bef4dce5b6d7bf388
+  External correlation Id: 158481374500599600
+  Machine Id:              8WaRfJAbS1sTFKXqZfSWPSgtFGA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kgtur-6000.5.2" (connect: 0.00s, validation: 0.01s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2-notifications" at "2026-07-17T03:41:20.4062603Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token T2P4YQ-GWt...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476009177284-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 2.05s
+[Licensing::Module] Licensing is initialized (took 1.08s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.5.2f1 (eb73d3b415a1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/kgtur/CandyCrittersTester/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4060 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.15.7283
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7957 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7957 MB
+    App VRAM Budget: 7189 MB
+    Driver:          32.0.15.7283
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56608
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.007145 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.005 seconds
+Domain Reload Profiling: 2102ms
+	BeginReloadAssembly (279ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (154ms)
+	LoadAllAssembliesAndSetupDomain (617ms)
+		LoadAssemblies (273ms)
+		AnalyzeDomain (437ms)
+			TypeCache.Refresh (434ms)
+				TypeCache.ScanAssembly (407ms)
+	FinalizeReload (1010ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (245ms)
+			ProcessInitializeOnLoadMethodAttributes (392ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 58 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.13 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.ai.navigation@42d896194035)
+    com.unity.collab-proxy@2.12.4 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e)
+    com.unity.ide.rider@3.0.38 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.19.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.inputsystem@21a28c3a6c83)
+    com.unity.timeline@1.8.12 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.timeline@8cd8509afae5)
+    com.unity.visualscripting@1.9.11 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.visualscripting@8bed5ad90189)
+    com.unity.searcher@4.9.4 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.unity.burst@1.8.29 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.burst@6bb9aca3ef38)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.2d.sprite@053a968eab56)
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.multiplayer.center@b860850997d0)
+    com.unity.render-pipelines.universal@17.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.render-pipelines.universal@748d7458cc62)
+    com.unity.test-framework@1.7.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.test-framework@1405238725ab)
+    com.unity.ugui@2.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.ugui@3d1ea40b73ef)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.ext.nunit@44f7d31723bd)
+    com.unity.render-pipelines.core@17.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.render-pipelines.core@9fe9377312a8)
+    com.unity.shadergraph@17.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.shadergraph@2df19e8719bc)
+    com.unity.render-pipelines.universal-config@17.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.render-pipelines.universal-config@fdda01c80fe3)
+    com.unity.collections@6.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.collections@a43cabe808ca)
+    com.unity.mathematics@1.4.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.mathematics@981956d94fb6)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\kgtur\CandyCrittersTester
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 74.2683ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/kgtur/CandyCrittersTester
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@6bb9aca3ef38\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 759.2466ms
+ExitCode: 0 Duration: 1s522ms
+[730/926    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (1.36 seconds), 1 items updated, 926 evaluated
+AssetDatabase: script compilation time: 2.881965s
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 135.52 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 3.86 ms, found 4 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  7.322 seconds
+Domain Reload Profiling: 10015ms
+	BeginReloadAssembly (544ms)
+		DisableScriptedObjects (44ms)
+		CreateAndSetChildDomain (186ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (135ms)
+	LoadAllAssembliesAndSetupDomain (1953ms)
+		LoadAssemblies (1487ms)
+		AnalyzeDomain (488ms)
+			TypeCache.Refresh (344ms)
+				TypeCache.ScanAssembly (324ms)
+			BuildScriptInfoCaches (120ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (7324ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (4914ms)
+			ProcessInitializeOnLoadMethodAttributes (320ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (40ms)
+Starting new worker id: 0 with log in C:/Users/kgtur/CandyCrittersTester/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=c80d944f1584c0543a9023ee5b5d6e91): Total: 29.126 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=23128 ms
+		Asset DB Callback time: managed=137 ms, native=76 ms
+		Scripting: domain reloads=1, domain reload time=2804 ms, compile time=2884 ms, other=94 ms
+		Project Asset Count: scripts=1345, non-scripts=2369
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 80.814ms
+	ApplyChangesToAssetFolders: 1.544ms
+	Scan: 557.532ms
+	Collect global state as custom dependencies: 4.761ms
+	CategorizeScriptCompilationAssets: 3454.837ms
+	ProcessAssetsWithTransientArtifactChanges: 153.619ms
+	CategorizeAssets: 87.669ms
+	CompileScripts: 2884.367ms
+	ImportOutOfDateAssets: 7576.649ms (7488.858ms without children)
+		UnloadImportedAssets: 0.914ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.965ms
+		ImportSchedulerStart: 85.855ms
+	PostProcessAllAssets: 137.623ms
+		MonoPostProcessAllAssets: 137.509ms
+			SyncVS.PostprocessSyncProject 68.485ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 24.478ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 8.796ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.823ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.638ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.469ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.998ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.828ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.740ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.701ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.383ms
+	UnloadStreamsBegin: 6.757ms
+	PersistCurrentRevisions: 0.297ms
+	GenerateScriptTypeHashes: 3.179ms
+	GenerateScriptTypeSerializationHashes: 5.664ms
+	Untracked: 14168.801ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 5.439ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-CandyCrittersTester
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Scene01_MainMenu.unity'
+	Deserialize:            204.828 ms
+	Integration:            606.810 ms
+	Integration of assets:  6.524 ms
+	Thread Wait Time:       -0.004 ms
+	Total Operation Time:   818.159 ms
+Unloading 6522 unused Assets / (3.3 MB). Loaded Objects now: 7525.
+Memory consumption went from 471.0 MB to 467.7 MB.
+Total: 23.782100 ms (FindLiveObjects: 0.932500 ms CreateObjectMapping: 3.698200 ms MarkObjects: 12.139700 ms  DeleteObjects: 7.006900 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
+[LAYOUT] About to save layout C:\Users\kgtur\CandyCrittersTester\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/kgtur/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 44.325 seconds
+	Project init time: 				40.716 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		1.617 seconds
+		Asset Database init time: 		2.095 seconds
+		Global illumination init time: 	0.006 seconds
+		Assemblies load time: 			2.292 seconds
+		Unity extensions init time: 	0.063 seconds
+		Asset Database refresh time: 	29.126 seconds
+	Scene opening time: 			3.188 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1784259722679,"processId":22608,"projectLoad":44.3251494,"projectInit":40.7164891,"templateInit":0.0,"packageManagerInit":1.6172254,"assetDatabaseInit":2.0951524,"globalIlluminationInit":0.0056041,"assembliesLoad":2.292305,"unityExtensionsInit":0.0634106,"assetDatabaseRefresh":29.1258647,"sceneOpening":3.1880724}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1784259722679,"processId":22608,"editorVersion":"6000.5.2f1 (eb73d3b415a1)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=f6ffeda432b12a34f9e7015b31932a0a): Total: 0.199 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/kgtur/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.033s, timestamps: [44.567 - 44.600]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "T2P4YQ-G"... (expires: 2026-07-17T04:02:58Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '7ee51209-278f-411d-be83-8ce287c306c7'.
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=aff70f0e8a858cf40a7e841e444f23ff): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+
+[main 2026-07-17T03:44:53.754Z] StorageMainService: creating application shared storage
+[main 2026-07-17T03:44:54.256Z] [shared storage] Creating shared storage database at 'c:\Users\kgtur\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-07-17T03:44:54.260Z] [shared storage] Initializing fallback application storage (path: c:\Users\kgtur\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-07-17T03:44:54.415Z] [shared storage] Fallback application storage initialized with 198 items
+[main 2026-07-17T03:44:54.422Z] update#setState idle
+(node:27828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-07-17T03:45:24.518Z] update#setState checking for updates
+[main 2026-07-17T03:45:24.720Z] update#setState idle
+[main 2026-07-17T03:46:34.926Z] Extension host with pid 18088 exited with code: 0, signal: unknown.
+Asset Pipeline Refresh (id=6bda2d5c0144e3c4d9b044d6fa7e8ecf): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+
+[main 2026-07-17T03:46:54.803Z] StorageMainService: creating application shared storage
+[main 2026-07-17T03:46:55.066Z] [shared storage] Creating shared storage database at 'c:\Users\kgtur\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-07-17T03:46:55.070Z] [shared storage] Initializing fallback application storage (path: c:\Users\kgtur\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-07-17T03:46:55.126Z] [shared storage] Fallback application storage initialized with 198 items
+[main 2026-07-17T03:46:55.147Z] update#setState idle
+(node:16368) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-07-17T03:47:25.212Z] update#setState checking for updates
+[main 2026-07-17T03:47:25.342Z] update#setState idle
+Asset Pipeline Refresh (id=d25d1f57660d9a14687439e7abbf2f0d): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=06bf16845672cf94d8aaa3ee667c2106): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+
+Asset Pipeline Refresh (id=256a67d79dfafe74a80854639aa413c1): Total: 0.059 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+
+Starting new worker id: 1 with log in C:/Users/kgtur/CandyCrittersTester/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: be5d2a3629a02564babc9924c742cd0e - Path: Assets/_Project/Scripts/Managers/WaveManager.cs - Importer: PreviewImporter -> (ImportResultId: '2cdff7a2263f972393845baa1c4fc8ca') in 0.2295013 seconds
+[Worker0] Imported GUID: 41cb5fc23e167db4296e202a9ff046a5 - Path: Assets/_Project/Scripts/Managers/LevelProgressManager.cs - Importer: PreviewImporter -> (ImportResultId: '7a8ec636aa935e970c17124d8d34d7e2') in 0.047617 seconds
+Worker ready: AssetImportWorkerHW1 1
+[Licensing::Client] Successfully resolved entitlement details
+
+[main 2026-07-17T03:55:13.802Z] Extension host with pid 22008 exited with code: 0, signal: unknown.
+Asset Pipeline Refresh (id=5adc4a19a9fc67147a8d6d08f9dbe199): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 48543; Successful remaps: 18614
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout C:\Users\kgtur\CandyCrittersTester\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/kgtur/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-kgtur-6000.5.2-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-kgtur-6000.5.2 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 5032
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1784260525699,"processId":22608,"allocatedMemory":52701630,"memoryLabels":[{"Default":216275},{"Permanent":15516},{"NewDelete":65949},{"Thread":4206712},{"Manager":822024},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":864564},{"Material":24},{"GfxDevice":64760},{"GfxThread":4608},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":164728},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1574468},{"BaseObject":1678793},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":45587},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9740},{"StaticString":3808},{"Utility":2674108},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":17165},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7096},{"WebRequest":12977},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33050108},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":933544},{"CoreStats":13688},{"Identifiers":6768},{"Gui":802808},{"EditorUtility":275963},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4602315},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35345},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3480},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}

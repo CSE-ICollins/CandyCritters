@@ -1,0 +1,27 @@
+[2026-07-17T15:33:22.905Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.2f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 5748 --ipc-path Unity-Upm-5748 -l 2 --log-file C:\\Users\\kgtur\\CandyCrittersTester/Logs/upm.log
+[2026-07-17T15:33:22.959Z][INFO] IPC server started (IPC path=Unity-Upm-5748).
+[2026-07-17T15:33:22.959Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-5748.
+[2026-07-17T15:33:27.577Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:27.787Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:27.796Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-17T15:33:28.601Z][INFO] config:project:get-registries --> 200 (805 ms)
+[2026-07-17T15:33:29.019Z][INFO] project:list-packages --> 200 (1443 ms)
+[2026-07-17T15:33:29.040Z][INFO] project:list-packages --> 200 (1254 ms)
+[2026-07-17T15:33:47.769Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:47.779Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:48.011Z][INFO] project:list-packages --> 200 (232 ms)
+[2026-07-17T15:33:48.012Z][INFO] project:list-packages --> 200 (243 ms)
+[2026-07-17T15:33:50.555Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:50.685Z][INFO] project:list-packages --> 200 (130 ms)
+[2026-07-17T15:33:50.900Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-17T15:33:50.905Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-07-17T15:33:57.440Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-17T15:33:57.666Z][INFO] project:list-packages --> 200 (226 ms)
