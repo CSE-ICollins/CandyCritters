@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.InputSystem; // Using New Input System tracking framework!
+using UnityEngine.InputSystem; 
 
 public class LevelProgressManager : MonoBehaviour
 {
@@ -74,7 +74,7 @@ public class LevelProgressManager : MonoBehaviour
             TriggerDayVictory();
         }
 
-        // Safe keyboard read checking the 'K' key via modern Input System
+        // uses k to test game failure by adding ruined recipes for debugging purposes
         if (Keyboard.current != null && Keyboard.current.kKey.wasPressedThisFrame)
         {
             AddRuinedRecipe();
@@ -125,7 +125,7 @@ public class LevelProgressManager : MonoBehaviour
         PlayerPrefs.Save();
     }
 
-    // NEW METHOD: Call this from your physical sugar cube click-collection script!
+    
     public void CollectPhysicalSugar(int amount = 25)
     {
         if (isGameOver) return;
@@ -179,8 +179,7 @@ public class LevelProgressManager : MonoBehaviour
         }
     }
 
-    // --- BUTTON CALLBACK FUNCTION ---
-    // Link your Next Day Button directly to this function in the inspector!
+    
     public void AdvanceToNextDay()
     {
         Debug.Log("[LevelProgressManager] Progressing game state. Loading the next day layout scene...");
@@ -200,7 +199,7 @@ public class LevelProgressManager : MonoBehaviour
         }
     }
 
-    // INSPECTOR TOOL: Right click the component name in Editor to reset test values to defaults
+    
     [ContextMenu("Reset Saved Game Data")]
     public void ResetSavedData()
     {
