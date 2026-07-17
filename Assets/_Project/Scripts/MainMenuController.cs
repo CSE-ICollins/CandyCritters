@@ -6,15 +6,13 @@ public class MainMenuController : MonoBehaviour
     {
         Debug.Log("[MainMenu] Play button clicked! Wiping old persistent records to guarantee a clean Day 1 start.");
 
-        // --- AUTOMATIC RUN RESET ---
-        // Clears the registry keys completely before loading the kitchen scene
         PlayerPrefs.DeleteKey("SavedCurrentDay");
         PlayerPrefs.DeleteKey("SavedSugarBalance");
         PlayerPrefs.Save(); 
 
         if (LoadingScreenManager.Instance != null)
         {
-            LoadingScreenManager.Instance.InitiateLoadSequence(2);
+            LoadingScreenManager.Instance.InitiateLoadSequence("Scene02_GameplayGrid");
         }
         else
         {

@@ -9,40 +9,31 @@ public class LevelProgressManager : MonoBehaviour
     [SerializeField] private UIManager uiManager; 
 
     [Header("Timer UI Settings")]
-    [Tooltip("Drag the Slider component of your orange TimerBar here")]
     [SerializeField] private Slider timerSlider;
-    [SerializeField] private float dayDurationInSeconds = 60f; // Total day length
+    [SerializeField] private float dayDurationInSeconds = 60f; 
 
     [Header("Live Text UI Displays")]
-    [Tooltip("Drag your RuinedRecipeCounter TextMeshPro component here")]
     [SerializeField] private TextMeshProUGUI ruinedTextDisplay;
-    
-    [Tooltip("Drag your Sugar Counter TextMeshPro component here")]
     [SerializeField] private TextMeshProUGUI sugarTextDisplay;
 
-    // Core state tracking parameters
     private float currentTimerValue = 0f;
     private int currentRuinedCount = 0;
     private bool isGameOver = false;
 
-    // Profile Account parameters
     private int currentDay = 1;
-    private int currentSugarBalance = 500; // Live gameplay balance tracking
+    private int currentSugarBalance = 500; 
 
     private void Start()
     {
         isGameOver = false;
         currentTimerValue = 0f;
-        Time.timeScale = 1f; // Always unfreeze game time on frame one!
+        Time.timeScale = 1f; 
 
-        // Force placement system raycasts to wake up for the fresh day
         PlacementManager.IsPlacementActive = true;
 
-        // Fetch saved profile stats (Defaults to Day 1 and 500 Sugar if brand new profile!)
         currentDay = PlayerPrefs.GetInt("SavedCurrentDay", 1);
         currentSugarBalance = PlayerPrefs.GetInt("SavedSugarBalance", 500); 
 
-        // Configure visual clock bar values to start completely full
         if (timerSlider != null)
         {
             timerSlider.minValue = 0f;
@@ -50,7 +41,6 @@ public class LevelProgressManager : MonoBehaviour
             timerSlider.value = dayDurationInSeconds; 
         }
 
-        // Initialize visual text elements instantly on frame one
         UpdateRecipeUI();
         UpdateSugarUI();
     }
@@ -59,29 +49,24 @@ public class LevelProgressManager : MonoBehaviour
     {
         if (isGameOver) return;
 
-        // Progress clock time forward
         currentTimerValue += Time.deltaTime;
         
         if (timerSlider != null)
         {
-            // Visual subtraction drains the bar toward empty as time runs out!
             timerSlider.value = dayDurationInSeconds - currentTimerValue;
         }
 
-        // VICTORY CRITERIA: Timer matches target day length
         if (currentTimerValue >= dayDurationInSeconds)
         {
             TriggerDayVictory();
         }
 
-        // uses k to test game failure by adding ruined recipes for debugging purposes
         if (Keyboard.current != null && Keyboard.current.kKey.wasPressedThisFrame)
         {
             AddRuinedRecipe();
         }
     }
 
-    // --- RECIPE TRACKING ---
     public void AddRuinedRecipe()
     {
         if (isGameOver) return;
@@ -89,7 +74,6 @@ public class LevelProgressManager : MonoBehaviour
         currentRuinedCount++;
         UpdateRecipeUI();
 
-        // LOSS CRITERIA: 20 or more recipes are ruined
         if (currentRuinedCount >= 20)
         {
             TriggerDayFailure();
@@ -104,7 +88,6 @@ public class LevelProgressManager : MonoBehaviour
         }
     }
 
-    // --- SUGAR CURRENCY TRACKING ---
     private void UpdateSugarUI()
     {
         if (sugarTextDisplay != null)
@@ -113,7 +96,6 @@ public class LevelProgressManager : MonoBehaviour
         }
     }
 
-    // Call this whenever player collects/buys sugar in-game
     public void AdjustSugarBalance(int amount)
     {
         currentSugarBalance += amount;
@@ -125,7 +107,6 @@ public class LevelProgressManager : MonoBehaviour
         PlayerPrefs.Save();
     }
 
-    
     public void CollectPhysicalSugar(int amount = 25)
     {
         if (isGameOver) return;
@@ -134,33 +115,25 @@ public class LevelProgressManager : MonoBehaviour
         AdjustSugarBalance(amount);
     }
 
-    // --- GAME OVER BRANCHES ---
     private void TriggerDayVictory()
     {
         isGameOver = true;
         PlacementManager.IsPlacementActive = false;
 
-        // Save progress tracking to memory profile
         int finalizedDayJustWon = currentDay;
         
-        // Calculate metrics
         int savedRecipes = 20 - currentRuinedCount; 
         int liveScoreCalculated = savedRecipes * 500; 
         int moneyEarnedCalculated = savedRecipes * 10; 
 
-        // --- CRITICAL BALANCE ADDITION FIX ---
-        // Credit the earnings directly into your ongoing wallet balance!
         currentSugarBalance += moneyEarnedCalculated;
 
-        // Advance day counter
         currentDay++;
         
-        // Save the updated day AND the new rich balance profile to disk memory!
         PlayerPrefs.SetInt("SavedCurrentDay", currentDay);
         PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
         PlayerPrefs.Save(); 
 
-        // Signal the UIManager blackboard window to render real metrics
         if (uiManager != null)
         {
             uiManager.DisplayVictory(finalizedDayJustWon, liveScoreCalculated, savedRecipes, 20, moneyEarnedCalculated);
@@ -174,32 +147,26 @@ public class LevelProgressManager : MonoBehaviour
         
         if (uiManager != null)
         {
-            // Pass the active day value down so the defeat screen reads correctly
             uiManager.DisplayLoss(currentDay);
         }
     }
 
-    
     public void AdvanceToNextDay()
     {
         Debug.Log("[LevelProgressManager] Progressing game state. Loading the next day layout scene...");
 
-        // Unfreeze time state configurations before loading the next scene context
         Time.timeScale = 1f;
 
-        // Route through our Global Loading Screen manager to load the gameplay grid cleanly (Scene Index 2)
         if (LoadingScreenManager.Instance != null)
         {
-            LoadingScreenManager.Instance.InitiateLoadSequence(2);
+            LoadingScreenManager.Instance.InitiateLoadSequence("Scene02_GameplayGrid");
         }
         else
         {
-            // Direct load fallback if booting directly into scene context
-            UnityEngine.SceneManagement.SceneManager.LoadScene(2);
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scene02_GameplayGrid");
         }
     }
 
-    
     [ContextMenu("Reset Saved Game Data")]
     public void ResetSavedData()
     {
