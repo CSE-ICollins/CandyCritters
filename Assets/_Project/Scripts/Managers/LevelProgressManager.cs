@@ -21,7 +21,7 @@ public class LevelProgressManager : MonoBehaviour
     private bool isGameOver = false;
 
     private int currentDay = 1;
-    private int currentSugarBalance = 500; 
+    private int currentSugarBalance = 200; 
 
     private void Start()
     {
@@ -32,7 +32,10 @@ public class LevelProgressManager : MonoBehaviour
         PlacementManager.IsPlacementActive = true;
 
         currentDay = PlayerPrefs.GetInt("SavedCurrentDay", 1);
-        currentSugarBalance = PlayerPrefs.GetInt("SavedSugarBalance", 500); 
+        
+        currentSugarBalance = 200;
+        PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
+        PlayerPrefs.Save();
 
         if (timerSlider != null)
         {
@@ -171,6 +174,6 @@ public class LevelProgressManager : MonoBehaviour
     public void ResetSavedData()
     {
         PlayerPrefs.DeleteAll();
-        Debug.Log("Saved game data wiped! Next launch starts fresh at Day 1 with 500 Sugar.");
+        Debug.Log("Saved game data wiped! Next launch starts fresh at Day 1 with 200 Sugar.");
     }
 }

@@ -54,7 +54,7 @@ public class DefenderSelectorJar : MonoBehaviour
             // Pass the prefab and cost over to the PlacementManager!
             placementManager.SetSelectedDefender(defenderPrefab, defenderCost);
             
-            // Visual feedback: Light up this jar (and we'll reset other jars later)
+            
             HighlightJar();
             Debug.Log($"[SelectorJar] Selected {defenderPrefab.name} (Cost: {defenderCost})!");
         }

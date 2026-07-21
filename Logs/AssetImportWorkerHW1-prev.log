@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur" at "2026-07-17T03:52:50.1040247Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur" at "2026-07-20T15:30:48.8820087Z"
 Built from '6000.5/staging' branch; Version is '6000.5.2f1 (eb73d3b415a1) revision 15430611'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16003 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-07-17T03:52:50Z
+Date: 2026-07-20T15:30:48Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ C:/Users/kgtur/CandyCrittersTester
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-51389
+61296
 -parentPid
-22608
+26824
 -analyticsCloudUserId
 2476009177284
 -analyticsCloudProjectId
@@ -78,12 +78,12 @@ C:/Users/kgtur/CandyCrittersTester
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [15700]  Target information:
+Player connection [8712]  Target information:
 
-Player connection [15700]  * "[IP] 192.168.88.21 [Port] 0 [Flags] 2 [Guid] 2299569275 [EditorId] 2299569275 [Version] 1048832 [Id] WindowsEditor(7,Katies_Laptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [8712]  * "[IP] 192.168.1.36 [Port] 0 [Flags] 2 [Guid] 1981964405 [EditorId] 1981964405 [Version] 1048832 [Id] WindowsEditor(7,Katies_Laptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [15700] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [15700] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [8712] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8712] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -95,7 +95,10 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 33.60 ms, found 4 plugins.
+Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
+Got setting from build profile YAML, name `m_BuildTarget`, value `19`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Refreshing native plugins compatible for Editor in 38.74 ms, found 4 plugins.
 Initialize engine version: 6000.5.2f1 (eb73d3b415a1)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/kgtur/CandyCrittersTester/Assets
@@ -114,30 +117,30 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56716
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56504
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
-Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.009988 seconds.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-kgtur"
 [Licensing::IpcConnector] LicenseClient-kgtur channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2" at "2026-07-17T03:52:53.7961509Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 31088, path: "C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2" at "2026-07-20T15:30:51.3161484Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22864, path: "C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              e20a88c3b32b4748a170d9b218877a8f
-  Correlation Id:          f103eaacb863ce8bef4dce5b6d7bf388
-  External correlation Id: 648840302976828432
+  Session Id:              bfdaa9f326b24a63b35a5628744045d4
+  Correlation Id:          6c43e482a31b228b32e3fa30ba9095f5
+  External correlation Id: 7370818391798661024
   Machine Id:              8WaRfJAbS1sTFKXqZfSWPSgtFGA=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kgtur-6000.5.2" (connect: 0.00s, validation: 0.01s, handshake: 0.02s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2-notifications" at "2026-07-17T03:52:53.8286938Z"
-[Licensing::Module] Licensing Background thread has ended after 3.73s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kgtur-6000.5.2" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2-notifications" at "2026-07-20T15:30:51.3311932Z"
+[Licensing::Module] Licensing Background thread has ended after 2.45s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003481 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -146,23 +149,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.337 seconds
-Domain Reload Profiling: 3393ms
-	BeginReloadAssembly (639ms)
-	RebuildCommonClasses (25ms)
-	RebuildNativeTypeToScriptingClass (75ms)
-	initialDomainReloadingComplete (292ms)
-	LoadAllAssembliesAndSetupDomain (1017ms)
-		LoadAssemblies (631ms)
-		AnalyzeDomain (737ms)
-			TypeCache.Refresh (733ms)
-				TypeCache.ScanAssembly (688ms)
-	FinalizeReload (1345ms)
+- Finished resetting the current domain, in  0.877 seconds
+Domain Reload Profiling: 2014ms
+	BeginReloadAssembly (300ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (163ms)
+	LoadAllAssembliesAndSetupDomain (630ms)
+		LoadAssemblies (293ms)
+		AnalyzeDomain (483ms)
+			TypeCache.Refresh (480ms)
+				TypeCache.ScanAssembly (449ms)
+	FinalizeReload (880ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (9ms)
-			BeforeProcessingInitializeOnLoad (360ms)
-			ProcessInitializeOnLoadAttributes (338ms)
-			ProcessInitializeOnLoadMethodAttributes (370ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (214ms)
+			ProcessInitializeOnLoadAttributes (219ms)
+			ProcessInitializeOnLoadMethodAttributes (271ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -174,51 +177,183 @@ Curl error 3: URL rejected: Malformed input to a URL function
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
+Got setting from build profile YAML, name `m_Development`, value `0`
 Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 8.26 ms, found 4 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 4.93 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 7.83 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 4.95 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.468 seconds
-Domain Reload Profiling: 5928ms
-	BeginReloadAssembly (684ms)
-		DisableScriptedObjects (28ms)
-		CreateAndSetChildDomain (82ms)
-	RebuildCommonClasses (24ms)
-	RebuildNativeTypeToScriptingClass (59ms)
-	initialDomainReloadingComplete (271ms)
-	LoadAllAssembliesAndSetupDomain (2420ms)
-		LoadAssemblies (1451ms)
-		AnalyzeDomain (938ms)
-			TypeCache.Refresh (639ms)
-				TypeCache.ScanAssembly (596ms)
-			BuildScriptInfoCaches (248ms)
-			ResolveRequiredComponents (43ms)
-	FinalizeReload (2470ms)
+- Finished resetting the current domain, in  1.826 seconds
+Domain Reload Profiling: 4496ms
+	BeginReloadAssembly (934ms)
+		DisableScriptedObjects (494ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (1567ms)
+		LoadAssemblies (807ms)
+		AnalyzeDomain (779ms)
+			TypeCache.Refresh (621ms)
+				TypeCache.ScanAssembly (593ms)
+			BuildScriptInfoCaches (130ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (1828ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (10ms)
-			BeforeProcessingInitializeOnLoad (324ms)
-			ProcessInitializeOnLoadAttributes (946ms)
-			ProcessInitializeOnLoadMethodAttributes (359ms)
-			AfterProcessingInitializeOnLoad (23ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (252ms)
+			ProcessInitializeOnLoadAttributes (698ms)
+			ProcessInitializeOnLoadMethodAttributes (250ms)
+			AfterProcessingInitializeOnLoad (16ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Refreshing native plugins compatible for Editor in 8.89 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 4.39 ms, found 4 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 6509 unused Assets / (6.3 MB). Loaded Objects now: 7346.
-Memory consumption went from 320.1 MB to 313.8 MB.
-Total: 29.029200 ms (FindLiveObjects: 2.217300 ms CreateObjectMapping: 4.934200 ms MarkObjects: 14.040800 ms  DeleteObjects: 7.828300 ms)
+Unloading 6508 unused Assets / (5.0 MB). Loaded Objects now: 7395.
+Memory consumption went from 344.2 MB to 339.2 MB.
+Total: 16.201100 ms (FindLiveObjects: 2.758100 ms CreateObjectMapping: 3.390600 ms MarkObjects: 7.026400 ms  DeleteObjects: 3.021900 ms)
 
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.26 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.633 seconds
+Domain Reload Profiling: 2997ms
+	BeginReloadAssembly (428ms)
+		DisableScriptedObjects (39ms)
+		CreateAndSetChildDomain (81ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (143ms)
+	LoadAllAssembliesAndSetupDomain (738ms)
+		LoadAssemblies (665ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (12ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (1636ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (182ms)
+			ProcessInitializeOnLoadAttributes (594ms)
+			ProcessInitializeOnLoadMethodAttributes (254ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (47ms)
+Refreshing native plugins compatible for Editor in 3.02 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6506 unused Assets / (6.2 MB). Loaded Objects now: 7440.
+Memory consumption went from 343.3 MB to 337.1 MB.
+Total: 17.279800 ms (FindLiveObjects: 0.668100 ms CreateObjectMapping: 2.812200 ms MarkObjects: 7.067200 ms  DeleteObjects: 6.730300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 6.45 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.666 seconds
+Domain Reload Profiling: 3415ms
+	BeginReloadAssembly (491ms)
+		DisableScriptedObjects (55ms)
+		CreateAndSetChildDomain (74ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (1094ms)
+		LoadAssemblies (698ms)
+		AnalyzeDomain (412ms)
+			TypeCache.Refresh (16ms)
+			BuildScriptInfoCaches (373ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1668ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (240ms)
+			ProcessInitializeOnLoadAttributes (651ms)
+			ProcessInitializeOnLoadMethodAttributes (228ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (71ms)
+Refreshing native plugins compatible for Editor in 14.18 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6507 unused Assets / (5.9 MB). Loaded Objects now: 7443.
+Memory consumption went from 350.4 MB to 344.5 MB.
+Total: 19.812200 ms (FindLiveObjects: 0.808100 ms CreateObjectMapping: 3.754000 ms MarkObjects: 10.436200 ms  DeleteObjects: 4.811300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 6.28 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.649 seconds
+Domain Reload Profiling: 3015ms
+	BeginReloadAssembly (468ms)
+		DisableScriptedObjects (62ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (134ms)
+	LoadAllAssembliesAndSetupDomain (706ms)
+		LoadAssemblies (647ms)
+		AnalyzeDomain (38ms)
+			TypeCache.Refresh (13ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1654ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (190ms)
+			ProcessInitializeOnLoadAttributes (641ms)
+			ProcessInitializeOnLoadMethodAttributes (270ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (92ms)
+Refreshing native plugins compatible for Editor in 6.39 ms, found 4 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6507 unused Assets / (4.8 MB). Loaded Objects now: 7446.
+Memory consumption went from 353.6 MB to 348.8 MB.
+Total: 20.879700 ms (FindLiveObjects: 1.115500 ms CreateObjectMapping: 5.437600 ms MarkObjects: 9.729400 ms  DeleteObjects: 4.594500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

@@ -7,34 +7,27 @@ public class PlacementManager : MonoBehaviour
     [SerializeField] private GridManager gridManager;
 
     [Header("Current Selection")]
-    [Tooltip("The active defender prefab to place (set dynamically by selecting jars!)")]
     private GameObject activeDefenderPrefab; 
-    
-    [Tooltip("The cost of the currently selected defender")]
     private int activeDefenderCost = 0;
 
-    [Header("Rotation Calibration")]
-    [Tooltip("Adjust these values to counteract Blender's default import rotation")]
+    [Header("Placement Calibration")]
     [SerializeField] private Vector3 rotationCorrection = new Vector3(-90f, 0f, 0f);
 
     [Header("Hover Highlight Settings")]
-    [SerializeField] private Color highlightColor = new Color(0f, 0.5f, 1f, 0.4f); // Semi-transparent blue
+    [SerializeField] private Color highlightColor = new Color(0f, 0.5f, 1f, 0.4f);
 
-    // Static safety toggle to freeze mouse interaction when menus pop up
     public static bool IsPlacementActive = true; 
 
     private MeshRenderer lastHoveredRenderer;
 
     private void Update()
     {
-        // Safety lock: Stop highlighting or placement checking if the Victory screen is up
         if (!IsPlacementActive)
         {
             ResetLastHovered();
             return;
         }
 
-        // Only show hover highlights if the player has actually selected a defender from a jar!
         if (activeDefenderPrefab != null)
         {
             HandleHoverHighlight();
@@ -46,22 +39,18 @@ public class PlacementManager : MonoBehaviour
         }
         else
         {
-            // If nothing is selected, make sure we aren't highlighting tiles
             ResetLastHovered();
         }
     }
 
-    // --- Called by your DefenderSelectorJar script when clicked ---
     public void SetSelectedDefender(GameObject defenderPrefab, int cost)
     {
-        // Deselect previous jar highlights in the scene first (Unity 6 optimized)
         DefenderSelectorJar[] allJars = Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
         foreach (var jar in allJars)
         {
             jar.ResetHighlight();
         }
 
-        // Assign our new selection
         activeDefenderPrefab = defenderPrefab;
         activeDefenderCost = cost;
 
@@ -109,7 +98,6 @@ public class PlacementManager : MonoBehaviour
 
     private void TryPlaceDefender()
     {
-        // Absolute safety check: Do nothing if no plant is selected
         if (activeDefenderPrefab == null) return;
 
         Vector2 mousePosition = Mouse.current.position.ReadValue();
@@ -131,11 +119,10 @@ public class PlacementManager : MonoBehaviour
                         return;
                     }
 
-                    // --- ECONOMY CHECK ---
                     LevelProgressManager progressManager = Object.FindAnyObjectByType<LevelProgressManager>();
                     if (progressManager != null)
                     {
-                        int currentSugar = PlayerPrefs.GetInt("SavedSugarBalance", 500);
+                        int currentSugar = PlayerPrefs.GetInt("SavedSugarBalance", 200);
 
                         if (currentSugar < activeDefenderCost)
                         {
@@ -147,27 +134,28 @@ public class PlacementManager : MonoBehaviour
                     Quaternion finalRotation = Quaternion.Euler(rotationCorrection);
                     Vector3 spawnPos = new Vector3(tileWorldPos.x, tileWorldPos.y + 0.5f, tileWorldPos.z);
 
-                    // Spawn our dynamically selected defender prefab!
                     GameObject newDefender = Instantiate(activeDefenderPrefab, spawnPos, finalRotation);
-                    newDefender.transform.SetParent(this.transform);
+                    newDefender.transform.SetParent(this.transform, true);
 
+                    // Notify base Defender script
                     Defender defenderScript = newDefender.GetComponent<Defender>();
                     if (defenderScript != null)
                     {
                         defenderScript.SetupPlacement(targetNode.row, targetNode.column);
                     }
 
+                    // Safely notify ANY attached script (e.g. Sugarcane/SugarProducer) that placement is complete
+                    newDefender.SendMessage("OnDefenderPlaced", SendMessageOptions.DontRequireReceiver);
+
                     targetNode.isOccupied = true;
                     targetNode.occupant = newDefender;
 
-                    // --- ECONOMY DEDUCTION ---
                     if (progressManager != null)
                     {
                         progressManager.AdjustSugarBalance(-activeDefenderCost);
                         Debug.Log($"[PlacementManager] Placed {activeDefenderPrefab.name}! Deducted {activeDefenderCost} sugar.");
                     }
 
-                    // Cleanly deselect and turn off jar highlight glow
                     DeselectCurrentDefender();
                 }
             }
@@ -179,7 +167,6 @@ public class PlacementManager : MonoBehaviour
         activeDefenderPrefab = null;
         activeDefenderCost = 0;
 
-        // Reset all selection jars in the scene back to normal
         DefenderSelectorJar[] allJars = Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
         foreach (var jar in allJars)
         {

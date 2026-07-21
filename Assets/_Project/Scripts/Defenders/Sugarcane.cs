@@ -10,54 +10,65 @@ public class Sugarcane : MonoBehaviour
     [SerializeField] private float generationInterval = 5f;
 
     [Tooltip("How high and far the sugar cube gets tossed")]
-    [SerializeField] private float tossForceUp = 4f;
-    [SerializeField] private float tossForceSide = 2f;
+    [SerializeField] private float tossForceUp = 3f;
+    [SerializeField] private float tossForceSide = 1.5f;
 
     private float generationTimer;
 
     private void Start()
     {
-        // Initialize the timer
+        // Reset timer on spawn
         generationTimer = generationInterval;
     }
 
     private void Update()
     {
-        // Countdown timer
         generationTimer -= Time.deltaTime;
 
         if (generationTimer <= 0f)
         {
             GenerateSugar();
-            generationTimer = generationInterval; // Reset the timer
+            generationTimer = generationInterval;
         }
+    }
+
+    // Called automatically by PlacementManager.cs SendMessage
+    public void OnDefenderPlaced()
+    {
+        generationTimer = generationInterval;
+        Debug.Log("[Sugarcane] Activated timer upon grid placement!");
     }
 
     public void GenerateSugar()
     {
         if (sugarCubePrefab == null)
         {
-            Debug.LogWarning("[Sugarcane] Missing Sugar Cube Prefab reference!");
+            Debug.LogError("[Sugarcane] Cannot spawn! 'Sugar Cube Prefab' is NULL in the Inspector on " + gameObject.name);
             return;
         }
 
-        // 1. Spawning the physical cube slightly above the sugarcane's center
-        Vector3 spawnOffset = new Vector3(0f, 0.5f, 0f); 
-        GameObject spawnedSugar = Instantiate(sugarCubePrefab, transform.position + spawnOffset, Quaternion.identity);
+        // Always spawn elevated strictly in WORLD UP (Vector3.up) so it never clips under tiles
+        Vector3 spawnPoint = transform.position + (Vector3.up * 1.2f); 
+        
+        GameObject spawnedSugar = Instantiate(sugarCubePrefab, spawnPoint, Quaternion.identity);
 
-        // 2. Grabbing the Rigidbody to apply the physical toss
         Rigidbody rb = spawnedSugar.GetComponent<Rigidbody>();
         if (rb != null)
         {
-            // Generate a random direction so they don't all fly the exact same way
-            float randomDirectionX = Random.Range(-1f, 1f);
-            float randomDirectionZ = Random.Range(-1f, 1f);
-            Vector3 tossDirection = new Vector3(randomDirectionX * tossForceSide, tossForceUp, randomDirectionZ * tossForceSide);
+            float randomX = Random.Range(-1f, 1f) * tossForceSide;
+            float randomZ = Random.Range(-1f, 1f) * tossForceSide;
 
-            // Toss the cube!
-            rb.AddForce(tossDirection, ForceMode.VelocityChange);
+            // Force pure World Up for the arc jump so rotationCorrection doesn't throw it into the floor
+            Vector3 tossVector = new Vector3(randomX, tossForceUp, randomZ);
+
+            rb.isKinematic = false; // Ensure physics is active
+            rb.AddForce(tossVector, ForceMode.Impulse);
+        }
+        else
+        {
+            Debug.LogWarning("[Sugarcane] Spawned sugar cube, but it is missing a Rigidbody component!");
         }
 
-        Debug.Log("[Sugarcane] Successfully generated and tossed a physical sugar cube!");
+        Debug.Log("[Sugarcane] Successfully generated a sugar cube at position: " + spawnPoint);
     }
 }

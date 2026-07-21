@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur" at "2026-07-20T15:16:59.3429215Z"
 Built from '6000.5/staging' branch; Version is '6000.5.2f1 (eb73d3b415a1) revision 15430611'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur" at "2026-07-17T03:41:18.3950619Z"
 OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16003 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-07-17T03:41:18Z
+Date: 2026-07-20T15:16:59Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ production
 -licensingIpc
 LicenseClient-kgtur
 -hubSessionId
-c431f7b4-7229-40ce-9fd3-3489536b6faf
+45b5e369-cfd2-4b16-9fb8-e98d728546f2
 -accessToken
-T2P4YQ-GWtkf3GkUPIEJJDTDLFfJZHHuQmlVxPK3BrM002f
+iLWKxN9rjhgvC3kFTnGmG93nNsiMIymDf__1r_aV3K8002f
 Successfully changed project path to: C:\Users\kgtur\CandyCrittersTester
 C:/Users/kgtur/CandyCrittersTester
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -60,45 +60,50 @@ C:/Users/kgtur/CandyCrittersTester
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [11716]  Target information:
+Player connection [32208]  Target information:
 
-Player connection [11716]  * "[IP] 192.168.88.21 [Port] 55505 [Flags] 2 [Guid] 2120983832 [EditorId] 2120983832 [Version] 1048832 [Id] WindowsEditor(7,Katies_Laptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [32208]  * "[IP] 192.168.1.36 [Port] 55504 [Flags] 2 [Guid] 299666972 [EditorId] 299666972 [Version] 1048832 [Id] WindowsEditor(7,Katies_Laptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11716] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [11716] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [32208] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [32208] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-22608" after 0.5 seconds.
+[Package Manager] Connected to IPC stream "Upm-26824" after 11.1 seconds.
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-kgtur"
 [Licensing::IpcConnector] LicenseClient-kgtur channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2" at "2026-07-17T03:41:20.3855772Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 31088, path: "C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Channel LicenseClient-kgtur-6000.5.2 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 22864)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-kgtur-6000.5.2, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2" at "2026-07-20T15:17:47.9436057Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22864, path: "C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              9190cab168ea45dba07c5ee75882f518
-  Correlation Id:          f103eaacb863ce8bef4dce5b6d7bf388
-  External correlation Id: 158481374500599600
+  Session Id:              15ba612885d1411292af00b11c683a68
+  Correlation Id:          6c43e482a31b228b32e3fa30ba9095f5
+  External correlation Id: 7261740367158568409
   Machine Id:              8WaRfJAbS1sTFKXqZfSWPSgtFGA=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kgtur-6000.5.2" (connect: 0.00s, validation: 0.01s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2-notifications" at "2026-07-17T03:41:20.4062603Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kgtur-6000.5.2" (connect: 22.28s, validation: 1.16s, handshake: 0.20s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kgtur-6000.5.2-notifications" at "2026-07-20T15:17:49.3030942Z"
+[Licensing::Module] Connected to LicensingClient (PId: 22864, launch time: 0.13, total connection time: 23.64s)
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token T2P4YQ-GWt...
+[Licensing::Module] Successfully updated the access token iLWKxN9rjh...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 2476009177284-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.10
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 2.05s
-[Licensing::Module] Licensing is initialized (took 1.08s).
+[Licensing::Module] Licensing Background thread has ended after 50.54s
+[Licensing::Module] Licensing is initialized (took 26.93s).
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -107,6 +112,11 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
+Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
+Artifact Garbage Collection - Removed 1 unused hashed content files
+Got setting from build profile YAML, name `m_BuildTarget`, value `19`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Refreshing native plugins compatible for Editor in 8.34 ms, found 0 plugins.
 Initialize engine version: 6000.5.2f1 (eb73d3b415a1)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/kgtur/CandyCrittersTester/Assets
@@ -131,7 +141,7 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56608
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56824
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -139,30 +149,30 @@ Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.007145 seconds.
+Registered in 0.070022 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.005 seconds
-Domain Reload Profiling: 2102ms
-	BeginReloadAssembly (279ms)
-		CreateAndSetChildDomain (4ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (34ms)
-	initialDomainReloadingComplete (154ms)
-	LoadAllAssembliesAndSetupDomain (617ms)
-		LoadAssemblies (273ms)
-		AnalyzeDomain (437ms)
-			TypeCache.Refresh (434ms)
-				TypeCache.ScanAssembly (407ms)
-	FinalizeReload (1010ms)
+- Finished resetting the current domain, in  1.226 seconds
+Domain Reload Profiling: 7223ms
+	BeginReloadAssembly (350ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (667ms)
+	initialDomainReloadingComplete (1109ms)
+	LoadAllAssembliesAndSetupDomain (3852ms)
+		LoadAssemblies (312ms)
+		AnalyzeDomain (3542ms)
+			TypeCache.Refresh (3537ms)
+				TypeCache.ScanAssembly (2959ms)
+	FinalizeReload (1231ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			BeforeProcessingInitializeOnLoad (197ms)
-			ProcessInitializeOnLoadAttributes (245ms)
-			ProcessInitializeOnLoadMethodAttributes (392ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (288ms)
+			ProcessInitializeOnLoadAttributes (376ms)
+			ProcessInitializeOnLoadMethodAttributes (379ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -229,7 +239,7 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.collections@6.5.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.collections@a43cabe808ca)
     com.unity.mathematics@1.4.0 (location: C:\Users\kgtur\CandyCrittersTester\Library\PackageCache\com.unity.mathematics@981956d94fb6)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.04 seconds
+[Package Manager] Done registering packages in 0.08 seconds
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://localhost:80
 info: Microsoft.Hosting.Lifetime[0]
@@ -245,7 +255,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 74.2683ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 81.8028ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/kgtur/CandyCrittersTester
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
@@ -263,173 +273,2684 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 759.2466ms
-ExitCode: 0 Duration: 1s522ms
-[730/926    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (1.36 seconds), 1 items updated, 926 evaluated
-AssetDatabase: script compilation time: 2.881965s
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 1802.2015ms
+ExitCode: 0 Duration: 2s670ms
+[730/926    1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (2.45 seconds), 1 items updated, 926 evaluated
+AssetDatabase: script compilation time: 4.491158s
 Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 135.52 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 15.63 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 3.86 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 5.76 ms, found 4 plugins.
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  7.322 seconds
-Domain Reload Profiling: 10015ms
-	BeginReloadAssembly (544ms)
-		DisableScriptedObjects (44ms)
-		CreateAndSetChildDomain (186ms)
-	RebuildCommonClasses (20ms)
-	RebuildNativeTypeToScriptingClass (39ms)
-	initialDomainReloadingComplete (135ms)
-	LoadAllAssembliesAndSetupDomain (1953ms)
-		LoadAssemblies (1487ms)
-		AnalyzeDomain (488ms)
-			TypeCache.Refresh (344ms)
-				TypeCache.ScanAssembly (324ms)
-			BuildScriptInfoCaches (120ms)
-			ResolveRequiredComponents (18ms)
-	FinalizeReload (7324ms)
+- Finished resetting the current domain, in  9.446 seconds
+Domain Reload Profiling: 11455ms
+	BeginReloadAssembly (538ms)
+		DisableScriptedObjects (50ms)
+		CreateAndSetChildDomain (190ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (121ms)
+	LoadAllAssembliesAndSetupDomain (1309ms)
+		LoadAssemblies (801ms)
+		AnalyzeDomain (482ms)
+			TypeCache.Refresh (351ms)
+				TypeCache.ScanAssembly (331ms)
+			BuildScriptInfoCaches (114ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (9448ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (152ms)
-			ProcessInitializeOnLoadAttributes (4914ms)
-			ProcessInitializeOnLoadMethodAttributes (320ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (279ms)
+			ProcessInitializeOnLoadAttributes (6260ms)
+			ProcessInitializeOnLoadMethodAttributes (342ms)
 			AfterProcessingInitializeOnLoad (11ms)
-		AwakeInstancesAfterBackupRestoration (40ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
 Starting new worker id: 0 with log in C:/Users/kgtur/CandyCrittersTester/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=c80d944f1584c0543a9023ee5b5d6e91): Total: 29.126 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=1eecbb2096ce98040879ca2bb95b83bd): Total: 18.350 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=23128 ms
-		Asset DB Callback time: managed=137 ms, native=76 ms
-		Scripting: domain reloads=1, domain reload time=2804 ms, compile time=2884 ms, other=94 ms
-		Project Asset Count: scripts=1345, non-scripts=2369
+		Asset DB Process Time: managed=0 ms, native=11353 ms
+		Asset DB Callback time: managed=148 ms, native=129 ms
+		Scripting: domain reloads=1, domain reload time=2122 ms, compile time=4495 ms, other=100 ms
+		Project Asset Count: scripts=1346, non-scripts=2380
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 80.814ms
-	ApplyChangesToAssetFolders: 1.544ms
-	Scan: 557.532ms
-	Collect global state as custom dependencies: 4.761ms
-	CategorizeScriptCompilationAssets: 3454.837ms
-	ProcessAssetsWithTransientArtifactChanges: 153.619ms
-	CategorizeAssets: 87.669ms
-	CompileScripts: 2884.367ms
-	ImportOutOfDateAssets: 7576.649ms (7488.858ms without children)
-		UnloadImportedAssets: 0.914ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.965ms
-		ImportSchedulerStart: 85.855ms
-	PostProcessAllAssets: 137.623ms
-		MonoPostProcessAllAssets: 137.509ms
-			SyncVS.PostprocessSyncProject 68.485ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 24.478ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 8.796ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.823ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.638ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.469ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.998ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.828ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.740ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.701ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.383ms
-	UnloadStreamsBegin: 6.757ms
-	PersistCurrentRevisions: 0.297ms
-	GenerateScriptTypeHashes: 3.179ms
-	GenerateScriptTypeSerializationHashes: 5.664ms
-	Untracked: 14168.801ms
+	InvokePackagesCallback: 132.672ms
+	ApplyChangesToAssetFolders: 1.596ms
+	Scan: 714.307ms
+	Collect global state as custom dependencies: 9.065ms
+	CategorizeScriptCompilationAssets: 312.143ms
+	ProcessAssetsWithTransientArtifactChanges: 158.817ms
+	CategorizeAssets: 92.540ms
+	CompileScripts: 4494.792ms
+	ImportOutOfDateAssets: 9601.705ms (9529.841ms without children)
+		ReloadNativeAssets: 0.071ms
+		UnloadImportedAssets: 1.402ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.294ms
+		ImportSchedulerStart: 69.089ms
+	PostProcessAllAssets: 148.389ms
+		MonoPostProcessAllAssets: 148.303ms
+			SyncVS.PostprocessSyncProject 53.185ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 40.710ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 8.966ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.457ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.133ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.941ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.830ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.819ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.493ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.444ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.357ms
+	UnloadStreamsBegin: 6.115ms
+	PersistCurrentRevisions: 0.113ms
+	GenerateScriptTypeHashes: 3.751ms
+	GenerateScriptTypeSerializationHashes: 6.754ms
+	Untracked: 2665.459ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Scanning for USB devices : 5.439ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Scanning for USB devices : 3.812ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-CandyCrittersTester
-Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Assets/Scenes/Scene01_MainMenu.unity'
-	Deserialize:            204.828 ms
-	Integration:            606.810 ms
-	Integration of assets:  6.524 ms
-	Thread Wait Time:       -0.004 ms
-	Total Operation Time:   818.159 ms
-Unloading 6522 unused Assets / (3.3 MB). Loaded Objects now: 7525.
-Memory consumption went from 471.0 MB to 467.7 MB.
-Total: 23.782100 ms (FindLiveObjects: 0.932500 ms CreateObjectMapping: 3.698200 ms MarkObjects: 12.139700 ms  DeleteObjects: 7.006900 ms)
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 61719792.
+Loaded scene 'Assets/Scenes/Scene02_GameplayGrid.unity'
+	Deserialize:            282.164 ms
+	Integration:            1031.113 ms
+	Integration of assets:  44.588 ms
+	Thread Wait Time:       2.716 ms
+	Total Operation Time:   1360.582 ms
+Unloading 6519 unused Assets / (8.6 MB). Loaded Objects now: 7919.
+Memory consumption went from 0.54 GB to 0.53 GB.
+Total: 27.407500 ms (FindLiveObjects: 1.186600 ms CreateObjectMapping: 3.607500 ms MarkObjects: 13.620100 ms  DeleteObjects: 8.729900 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
-Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout C:\Users\kgtur\CandyCrittersTester\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/kgtur/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
 [MODES] ModeService[default].InitializeCurrentMode
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 44.325 seconds
-	Project init time: 				40.716 seconds
+[Project] Loading completed in 98.756 seconds
+	Project init time: 				94.170 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		1.617 seconds
-		Asset Database init time: 		2.095 seconds
-		Global illumination init time: 	0.006 seconds
-		Assemblies load time: 			2.292 seconds
-		Unity extensions init time: 	0.063 seconds
-		Asset Database refresh time: 	29.126 seconds
-	Scene opening time: 			3.188 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1784259722679,"processId":22608,"projectLoad":44.3251494,"projectInit":40.7164891,"templateInit":0.0,"packageManagerInit":1.6172254,"assetDatabaseInit":2.0951524,"globalIlluminationInit":0.0056041,"assembliesLoad":2.292305,"unityExtensionsInit":0.0634106,"assetDatabaseRefresh":29.1258647,"sceneOpening":3.1880724}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1784259722679,"processId":22608,"editorVersion":"6000.5.2f1 (eb73d3b415a1)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
-Asset Pipeline Refresh (id=f6ffeda432b12a34f9e7015b31932a0a): Total: 0.199 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Created GICache directory at C:/Users/kgtur/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.033s, timestamps: [44.567 - 44.600]
+		Package Manager init time: 		38.120 seconds
+		Asset Database init time: 		5.347 seconds
+		Global illumination init time: 	0.026 seconds
+		Assemblies load time: 			7.624 seconds
+		Unity extensions init time: 	0.061 seconds
+		Asset Database refresh time: 	18.352 seconds
+	Scene opening time: 			4.004 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1784560718003,"processId":26824,"projectLoad":98.7556113,"projectInit":94.1696111,"templateInit":0.0,"packageManagerInit":38.1197566,"assetDatabaseInit":5.3466721,"globalIlluminationInit":0.0264781,"assembliesLoad":7.6244436,"unityExtensionsInit":0.0610667,"assetDatabaseRefresh":18.3515264,"sceneOpening":4.0038633}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1784560718004,"processId":26824,"editorVersion":"6000.5.2f1 (eb73d3b415a1)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Asset Pipeline Refresh (id=e1a0234d728b8a141a2429caf2c58df2): Total: 0.210 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Created GICache directory at C:/Users/kgtur/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.067s, timestamps: [107.783 - 107.849]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "T2P4YQ-G"... (expires: 2026-07-17T04:02:58Z)
+[Licensing::Module] Successfully updated access token: "iLWKxN9r"... (expires: 2026-07-20T17:16:38Z)
 [Licensing::Client] Successfully resolved entitlement details
 UPID Received '7ee51209-278f-411d-be83-8ce287c306c7'.
 TrimDiskCacheJob: Current cache size 0mb
-Asset Pipeline Refresh (id=aff70f0e8a858cf40a7e841e444f23ff): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
-
-[main 2026-07-17T03:44:53.754Z] StorageMainService: creating application shared storage
-[main 2026-07-17T03:44:54.256Z] [shared storage] Creating shared storage database at 'c:\Users\kgtur\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
-[main 2026-07-17T03:44:54.260Z] [shared storage] Initializing fallback application storage (path: c:\Users\kgtur\AppData\Roaming\Code\User\globalStorage\state.vscdb)
-[main 2026-07-17T03:44:54.415Z] [shared storage] Fallback application storage initialized with 198 items
-[main 2026-07-17T03:44:54.422Z] update#setState idle
-(node:27828) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
-(Use `Code --trace-deprecation ...` to show where the warning was created)
-[main 2026-07-17T03:45:24.518Z] update#setState checking for updates
-[main 2026-07-17T03:45:24.720Z] update#setState idle
-[main 2026-07-17T03:46:34.926Z] Extension host with pid 18088 exited with code: 0, signal: unknown.
-Asset Pipeline Refresh (id=6bda2d5c0144e3c4d9b044d6fa7e8ecf): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
-
-[main 2026-07-17T03:46:54.803Z] StorageMainService: creating application shared storage
-[main 2026-07-17T03:46:55.066Z] [shared storage] Creating shared storage database at 'c:\Users\kgtur\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
-[main 2026-07-17T03:46:55.070Z] [shared storage] Initializing fallback application storage (path: c:\Users\kgtur\AppData\Roaming\Code\User\globalStorage\state.vscdb)
-[main 2026-07-17T03:46:55.126Z] [shared storage] Fallback application storage initialized with 198 items
-[main 2026-07-17T03:46:55.147Z] update#setState idle
-(node:16368) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
-(Use `Code --trace-deprecation ...` to show where the warning was created)
-[main 2026-07-17T03:47:25.212Z] update#setState checking for updates
-[main 2026-07-17T03:47:25.342Z] update#setState idle
-Asset Pipeline Refresh (id=d25d1f57660d9a14687439e7abbf2f0d): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=06bf16845672cf94d8aaa3ee667c2106): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
-
-Asset Pipeline Refresh (id=256a67d79dfafe74a80854639aa413c1): Total: 0.059 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Asset Pipeline Refresh (id=1ec5e747455063e4ea6698040bce5439): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
 Starting new worker id: 1 with log in C:/Users/kgtur/CandyCrittersTester/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: be5d2a3629a02564babc9924c742cd0e - Path: Assets/_Project/Scripts/Managers/WaveManager.cs - Importer: PreviewImporter -> (ImportResultId: '2cdff7a2263f972393845baa1c4fc8ca') in 0.2295013 seconds
-[Worker0] Imported GUID: 41cb5fc23e167db4296e202a9ff046a5 - Path: Assets/_Project/Scripts/Managers/LevelProgressManager.cs - Importer: PreviewImporter -> (ImportResultId: '7a8ec636aa935e970c17124d8d34d7e2') in 0.047617 seconds
+[Worker0] Imported GUID: 1f3380fdad635fa459d4a724ec9aed7f - Path: Assets/_Project/Scripts/Core/PlacementManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd783f3ad1437880db0c9170b3f9bd682') in 0.3227792 seconds
+Starting new worker id: 2 with log in C:/Users/kgtur/CandyCrittersTester/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: cce285c04e67f4d459513e3feb539dd0 - Path: Assets/_Project/Scripts/Defenders/Sugarcane.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3b00d72ff7e68e65075fa2dc5e014e16') in 0.0663309 seconds
+[Worker0] Imported GUID: 41cb5fc23e167db4296e202a9ff046a5 - Path: Assets/_Project/Scripts/Managers/LevelProgressManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5a25dc71a2a27639c37c5287f1d1b899') in 0.0404061 seconds
+[Worker0] Imported GUID: c47a411552d242f4788ac7f2b976aa92 - Path: Assets/Prefabs/sugarcane.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '93436fa5ed9dbeaf086fe946d5c1adf0') in 0.2420659 seconds
+[Worker0] Imported GUID: 317d929b7df8ca1459ef65109bd55204 - Path: Assets/Models/sugarcane.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f369ce856e499e29a9a436815f3eb725') in 0.1273072 seconds
+[Worker0] Imported GUID: 308f6e36b3def474b8a89e083c8a27a1 - Path: Assets/Scenes/Scene02_GameplayGrid.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ffaca74f53ba8241356bb4095db6244b') in 0.0569978 seconds
+[Worker0] Imported GUID: 91a64e4013dc64c499e925d53b1c8a63 - Path: Assets/Prefabs/crystalshooter.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5c3491c28e39bf5ed657e988f2628009') in 0.0873131 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.39 ms, found 4 plugins.
 Worker ready: AssetImportWorkerHW1 1
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Worker ready: AssetImportWorkerHW2 2
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.551 seconds
+Domain Reload Profiling: 5647ms
+	BeginReloadAssembly (1506ms)
+		DisableScriptedObjects (207ms)
+		CreateAndSetChildDomain (705ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (126ms)
+	LoadAllAssembliesAndSetupDomain (409ms)
+		LoadAssemblies (309ms)
+		AnalyzeDomain (34ms)
+			TypeCache.Refresh (11ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (3553ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (175ms)
+			ProcessInitializeOnLoadAttributes (905ms)
+			ProcessInitializeOnLoadMethodAttributes (247ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (1337ms)
+No restricted APIs configured; Validation skipped.
+Checking 23 assemblies for restricted APIs found 0 usage(s) in 9 ms
+Refreshing native plugins compatible for Editor in 5.40 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=94d504da306534643906fe36227f10f8): Total: 9.912 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4227 ms
+		Asset DB Callback time: managed=1501 ms, native=1615 ms
+		Scripting: domain reloads=1, domain reload time=2564 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1346, non-scripts=2380
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.471ms
+	ApplyChangesToAssetFolders: 0.590ms
+	Collect global state as custom dependencies: 2.828ms
+	ProcessAssetsWithTransientArtifactChanges: 371.285ms
+	CategorizeAssets: 97.900ms
+	CompileScripts: 2.423ms
+	ImportOutOfDateAssets: 3652.967ms (3587.686ms without children)
+		CollectScriptTypesHashes: 4.218ms
+		ReloadNativeAssets: 3.249ms
+		UnloadImportedAssets: 3.659ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.370ms
+		ImportSchedulerStart: 56.926ms
+	PostProcessAllAssets: 3090.539ms
+		AssemblyValidation.PostprocessAllAssets 44.195ms
+		PostprocessAssetsUpdateCachedIcon 35.398ms
+		PostProcessCallbackCreateDeferredMaterials 31.950ms
+		ComputeShaderImportPostprocess 18.170ms
+		ShaderAssetModifiedCallback 17.660ms
+		RaytracingShaderImportPostprocess 14.119ms
+		SpeedTreeImporter.PostprocessAllAssets 13.492ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 7.428ms
+		BlockShaderImporter.PostprocessAllAssets 7.367ms
+		XRBuildSystem.XRAssetImported 1.008ms
+		MonoPostProcessAllAssets: 1495.239ms
+			SyncVS.PostprocessSyncProject 484.835ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 342.971ms
+			AssetPostprocessor.OnPostprocessAllAssets 119.521ms
+			PostProcessor.OnPostprocessAllAssets 89.946ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 75.472ms
+			MaterialPostprocessor.OnPostprocessAllAssets 75.148ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 66.557ms
+			AssetChangedListener.OnPostprocessAllAssets 30.618ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 27.393ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 25.861ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.750ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.371ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.270ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 7.741ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.505ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.882ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.048ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.843ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.801ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.771ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.720ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.710ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.626ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.601ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.497ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.437ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.432ms
+			AssetEvents.OnPostprocessAllAssets 0.351ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.327ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.293ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.236ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.228ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.219ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.194ms
+	PostAssetChangesProfiler: 26.081ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.301ms
+	UnloadStreamsBegin: 3.213ms
+	PersistCurrentRevisions: 0.273ms
+	GenerateScriptTypeHashes: 9.117ms
+	GenerateScriptTypeSerializationHashes: 15.064ms
+	Untracked: 2648.043ms
+
+The GameObject 'Area Light' is an area light type, but the mode is not set to baked. URP only supports baked area lights, not realtime or mixed ones.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+UnityEditor.Rendering.Universal.URPProcessScene:OnProcessScene (UnityEngine.SceneManagement.Scene,UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.render-pipelines.universal@748d7458cc62/Editor/BuildProcessors/URPProcessScene.cs:56)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass19_0:<OnSceneProcess>b__1 (UnityEditor.Build.IProcessSceneWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IProcessScene, UnityEditor.Build.IProcessSceneWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IProcessScene>,System.Action`1<UnityEditor.Build.IProcessScene>,System.Collections.Generic.List`1<UnityEditor.Build.IProcessSceneWithReport>,System.Action`1<UnityEditor.Build.IProcessSceneWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnSceneProcess (UnityEngine.SceneManagement.Scene,UnityEditor.Build.Reporting.BuildReport)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@748d7458cc62/Editor/BuildProcessors/URPProcessScene.cs Line: 56)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            27.197 ms
+	Integration:            495.985 ms
+	Integration of assets:  0.057 ms
+	Thread Wait Time:       0.062 ms
+	Total Operation Time:   523.301 ms
+Gameplay Logic Grid Matrix successfully generated!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GridManager:GenerateCalibratedGrid () (at Assets/_Project/Scripts/Core/GridManager.cs:115)
+GridManager:Start () (at Assets/_Project/Scripts/Core/GridManager.cs:66)
+
+(Filename: Assets/_Project/Scripts/Core/GridManager.cs Line: 115)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+hud waiting for progrssion loop manager to load from main menu...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GameplayHUDController:UpdateHUDVisuals () (at Assets/_Project/Scripts/GameplayHUDController.cs:72)
+
+(Filename: Assets/_Project/Scripts/GameplayHUDController.cs Line: 72)
+
+[PlacementManager] Active selection updated to: crystalshooter (Cost: 100)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected crystalshooter (Cost: 100)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Shooter placed safely at Row: 2, Column: 5!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[PlacementManager] Placed crystalshooter! Deducted 100 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, -2.19)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+Sugarcane placed safely at Row: 2, Column: 2!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[Sugarcane] Activated timer upon grid placement!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:OnDefenderPlaced () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:39)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string,UnityEngine.SendMessageOptions)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:148)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 39)
+
+[PlacementManager] Placed sugarcane! Deducted 50 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Sugarcane placed safely at Row: 7, Column: 10!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[Sugarcane] Activated timer upon grid placement!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:OnDefenderPlaced () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:39)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string,UnityEngine.SendMessageOptions)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:148)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 39)
+
+[PlacementManager] Placed sugarcane! Deducted 50 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 90
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[PlacementManager] Active selection updated to: crystalshooter (Cost: 100)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected crystalshooter (Cost: 100)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+[PlacementManager] Cannot place! You need 100 sugar, but only have 0.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:129)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 129)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 70
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[PlacementManager] Cannot place! You need 100 sugar, but only have 0.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:129)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 129)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, 2.19)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-3.42, 2.19, 0.95)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 60
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:46)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (1.55, 2.19, -2.17)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[PlacementManager] Active selection updated to: crystalshooter (Cost: 100)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected crystalshooter (Cost: 100)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 40
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 30
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[PlacementManager] Active selection updated to: crystalshooter (Cost: 100)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected crystalshooter (Cost: 100)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+[SugarCube] Auto-collecting sugar cube after 5 seconds of sitting on the board!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs Line: 30)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:31)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 10
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, -2.19)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-3.42, 2.19, 0.95)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[SugarCube] Auto-collecting sugar cube after 5 seconds of sitting on the board!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs Line: 30)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:31)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.264 ms
+	Integration:            299.526 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.020 ms
+	Total Operation Time:   306.818 ms
+Unloading 5904 unused Assets / (2.5 MB). Loaded Objects now: 9008.
+Memory consumption went from 0.75 GB to 0.75 GB.
+Total: 34.959700 ms (FindLiveObjects: 0.954800 ms CreateObjectMapping: 3.343300 ms MarkObjects: 26.631200 ms  DeleteObjects: 4.028300 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=7e59a19598c1c3f41ae7168aa9a44349): Total: 0.105 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker2] Imported GUID: 1f3380fdad635fa459d4a724ec9aed7f - Path: Assets/_Project/Scripts/Core/PlacementManager.cs - Importer: PreviewImporter -> (ImportResultId: '3c5299bbf0d2f2aaa6cf4f50760fdc10') in 0.1324438 seconds
 [Licensing::Client] Successfully resolved entitlement details
 
-[main 2026-07-17T03:55:13.802Z] Extension host with pid 22008 exited with code: 0, signal: unknown.
-Asset Pipeline Refresh (id=5adc4a19a9fc67147a8d6d08f9dbe199): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-MonoPathRemapper: Attempts to remap: 48543; Successful remaps: 18614
+[main 2026-07-20T15:33:19.108Z] StorageMainService: creating application shared storage
+[main 2026-07-20T15:33:19.501Z] [shared storage] Creating shared storage database at 'c:\Users\kgtur\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-07-20T15:33:19.507Z] [shared storage] Initializing fallback application storage (path: c:\Users\kgtur\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-07-20T15:33:19.672Z] [shared storage] Fallback application storage initialized with 198 items
+[main 2026-07-20T15:33:19.680Z] update#setState idle
+(node:32424) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-07-20T15:33:49.757Z] update#setState checking for updates
+[main 2026-07-20T15:33:49.871Z] update#setState idle
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 3.5723ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/kgtur/CandyCrittersTester
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 16.7900ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 361 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 338 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with Library\Bee\artifacts\1900b0aE.dag\Unity.Collections.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Scripting, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\Managed\UnityEngine\Unity.Scripting.dll
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil.Rocks, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@6bb9aca3ef38\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 3421.0658ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 3421.1057ms
+ExitCode: 0 Duration: 12s
+[728/926    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[918/926    8s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[920/926    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 338 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[921/926    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 361 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[922/926    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[925/926    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (12.46 seconds), 6 items updated, 926 evaluated
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 103513152
+Total cache size after purge 103513152, took 00:00:00.6312706
+Refreshing native plugins compatible for Editor in 8.84 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.235 seconds
+Domain Reload Profiling: 5525ms
+	BeginReloadAssembly (1385ms)
+		DisableScriptedObjects (146ms)
+		CreateAndSetChildDomain (675ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (117ms)
+	LoadAllAssembliesAndSetupDomain (744ms)
+		LoadAssemblies (277ms)
+		AnalyzeDomain (412ms)
+			TypeCache.Refresh (20ms)
+			BuildScriptInfoCaches (372ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (3236ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (333ms)
+			ProcessInitializeOnLoadAttributes (736ms)
+			ProcessInitializeOnLoadMethodAttributes (263ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (1063ms)
+Refreshing native plugins compatible for Editor in 4.41 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=a482e196dd245944680e74e594fe7735): Total: 19.924 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3550 ms
+		Asset DB Callback time: managed=128 ms, native=22 ms
+		Scripting: domain reloads=1, domain reload time=2578 ms, compile time=13643 ms, other=0 ms
+		Project Asset Count: scripts=1346, non-scripts=2380
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 15.740ms
+	ApplyChangesToAssetFolders: 0.766ms
+	Scan: 31.253ms
+	Collect global state as custom dependencies: 17.655ms
+	OnSourceAssetsModified: 2.831ms
+	CategorizeScriptCompilationAssets: 0.057ms
+	ProcessAssetsWithTransientArtifactChanges: 11.206ms
+	CategorizeAssets: 85.493ms
+	CompileScripts: 13643.275ms
+	ImportOutOfDateAssets: 3325.129ms (3266.140ms without children)
+		CollectScriptTypesHashes: 3.857ms
+		ReloadNativeAssets: 3.146ms
+		UnloadImportedAssets: 0.333ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.022ms
+		ImportSchedulerStart: 54.461ms
+	PostProcessAllAssets: 128.928ms
+		XRBuildSystem.XRAssetImported 0.907ms
+		PostProcessCallbackCreateDeferredMaterials 0.097ms
+		MonoPostProcessAllAssets: 127.177ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.002ms
+			SyncVS.PostprocessSyncProject 15.580ms
+			AssetChangedListener.OnPostprocessAllAssets 14.826ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.555ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.214ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 4.587ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.201ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.115ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.119ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.714ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.326ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.522ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.430ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.303ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.227ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.154ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.060ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.862ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.859ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.833ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.740ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.708ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.671ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.582ms
+			AssetEvents.OnPostprocessAllAssets 0.515ms
+			PostProcessor.OnPostprocessAllAssets 0.501ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.445ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.349ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.347ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.318ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.290ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.248ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.245ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.221ms
+	PostAssetChangesProfiler: 8.188ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.453ms
+	UnloadStreamsBegin: 4.425ms
+	PersistCurrentRevisions: 0.217ms
+	GenerateScriptTypeHashes: 6.116ms
+	GenerateScriptTypeSerializationHashes: 10.359ms
+	Untracked: 2638.437ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.57 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.411 seconds
+Domain Reload Profiling: 5133ms
+	BeginReloadAssembly (1189ms)
+		DisableScriptedObjects (207ms)
+		CreateAndSetChildDomain (620ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (352ms)
+		LoadAssemblies (263ms)
+		AnalyzeDomain (40ms)
+			TypeCache.Refresh (12ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (3413ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (214ms)
+			ProcessInitializeOnLoadAttributes (737ms)
+			ProcessInitializeOnLoadMethodAttributes (269ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (1122ms)
+
+Asset Pipeline Refresh (id=50a323596ffee4845b10819aaa47eb06): Total: 5.545 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3639 ms
+		Asset DB Callback time: managed=71 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1830 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1346, non-scripts=2380
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.233ms
+	ApplyChangesToAssetFolders: 0.509ms
+	Collect global state as custom dependencies: 3.056ms
+	ProcessAssetsWithTransientArtifactChanges: 0.286ms
+	CategorizeAssets: 82.249ms
+	CompileScripts: 1.919ms
+	ImportOutOfDateAssets: 3478.401ms (3434.850ms without children)
+		CollectScriptTypesHashes: 1.429ms
+		ReloadNativeAssets: 2.051ms
+		UnloadImportedAssets: 0.469ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.036ms
+		ImportSchedulerStart: 39.966ms
+	PostProcessAllAssets: 71.650ms
+		MonoPostProcessAllAssets: 71.643ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.103ms
+			SyncVS.PostprocessSyncProject 20.051ms
+			AssetChangedListener.OnPostprocessAllAssets 14.826ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.555ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.214ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 4.587ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.183ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.285ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.119ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.714ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.629ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.522ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.430ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.303ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.227ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.154ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.060ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.860ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.859ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.846ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.708ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.671ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.582ms
+			AssetEvents.OnPostprocessAllAssets 0.515ms
+			PostProcessor.OnPostprocessAllAssets 0.501ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.477ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.445ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.318ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.308ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.290ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.246ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.245ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.227ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.221ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.267ms
+	PersistCurrentRevisions: 0.207ms
+	GenerateScriptTypeHashes: 4.486ms
+	GenerateScriptTypeSerializationHashes: 7.721ms
+	Untracked: 1893.617ms
+
+The GameObject 'Area Light' is an area light type, but the mode is not set to baked. URP only supports baked area lights, not realtime or mixed ones.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+UnityEditor.Rendering.Universal.URPProcessScene:OnProcessScene (UnityEngine.SceneManagement.Scene,UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.render-pipelines.universal@748d7458cc62/Editor/BuildProcessors/URPProcessScene.cs:56)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass19_0:<OnSceneProcess>b__1 (UnityEditor.Build.IProcessSceneWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IProcessScene, UnityEditor.Build.IProcessSceneWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IProcessScene>,System.Action`1<UnityEditor.Build.IProcessScene>,System.Collections.Generic.List`1<UnityEditor.Build.IProcessSceneWithReport>,System.Action`1<UnityEditor.Build.IProcessSceneWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnSceneProcess (UnityEngine.SceneManagement.Scene,UnityEditor.Build.Reporting.BuildReport)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@748d7458cc62/Editor/BuildProcessors/URPProcessScene.cs Line: 56)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            10.888 ms
+	Integration:            462.711 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   473.617 ms
+Gameplay Logic Grid Matrix successfully generated!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GridManager:GenerateCalibratedGrid () (at Assets/_Project/Scripts/Core/GridManager.cs:115)
+GridManager:Start () (at Assets/_Project/Scripts/Core/GridManager.cs:66)
+
+(Filename: Assets/_Project/Scripts/Core/GridManager.cs Line: 115)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+hud waiting for progrssion loop manager to load from main menu...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GameplayHUDController:UpdateHUDVisuals () (at Assets/_Project/Scripts/GameplayHUDController.cs:72)
+
+(Filename: Assets/_Project/Scripts/GameplayHUDController.cs Line: 72)
+
+[PlacementManager] Active selection updated to: crystalshooter (Cost: 100)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected crystalshooter (Cost: 100)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Shooter placed safely at Row: 3, Column: 7!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[PlacementManager] Placed crystalshooter! Deducted 100 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, 0.85)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Sugarcane placed safely at Row: 2, Column: 10!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[Sugarcane] Activated timer upon grid placement!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:OnDefenderPlaced () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:39)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string,UnityEngine.SendMessageOptions)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:148)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 39)
+
+[PlacementManager] Placed sugarcane! Deducted 50 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 90
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 70
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, -1.50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 60
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Sugarcane placed safely at Row: 5, Column: 4!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[Sugarcane] Activated timer upon grid placement!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:OnDefenderPlaced () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:39)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string,UnityEngine.SendMessageOptions)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:148)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 39)
+
+[PlacementManager] Placed sugarcane! Deducted 50 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 40
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (1.55, 2.19, 0.95)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 30
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 10
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[SugarCube] Auto-collecting sugar cube after 5 seconds of sitting on the board!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs Line: 30)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:31)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, 0.85)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-2.18, 2.19, -0.93)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:46)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[PlacementManager] Active selection updated to: sugarcane (Cost: 50)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:SetSelectedDefender (UnityEngine.GameObject,int) (at Assets/_Project/Scripts/Core/PlacementManager.cs:57)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:55)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 57)
+
+[SelectorJar] Selected sugarcane (Cost: 50)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DefenderSelectorJar:SelectThisDefender () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:59)
+DefenderSelectorJar:Update () (at Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs:43)
+
+(Filename: Assets/_Project/Scripts/Defenders/DefenderSelectorJar.cs Line: 59)
+
+Sugarcane placed safely at Row: 2, Column: 4!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:SetupPlacement (int,int) (at Assets/_Project/Scripts/Defenders/Defender.cs:28)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:144)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 28)
+
+[Sugarcane] Activated timer upon grid placement!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:OnDefenderPlaced () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:39)
+UnityEngine.GameObject:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.GameObject:SendMessage (string,UnityEngine.SendMessageOptions)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:148)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 39)
+
+[PlacementManager] Placed sugarcane! Deducted 50 sugar.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:156)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 156)
+
+[PlacementManager] Defender placed. Selection cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlacementManager:DeselectCurrentDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:176)
+PlacementManager:TryPlaceDefender () (at Assets/_Project/Scripts/Core/PlacementManager.cs:159)
+PlacementManager:Update () (at Assets/_Project/Scripts/Core/PlacementManager.cs:37)
+
+(Filename: Assets/_Project/Scripts/Core/PlacementManager.cs Line: 176)
+
+GameplayHUDController: Day timer has expired. Triggering end-of-day logic.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GameplayHUDController:Update () (at Assets/_Project/Scripts/GameplayHUDController.cs:44)
+
+(Filename: Assets/_Project/Scripts/GameplayHUDController.cs Line: 44)
+
+GameplayHUDController: ProgressionLoopManager.Instance is null. Cannot advance day.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+GameplayHUDController:Update () (at Assets/_Project/Scripts/GameplayHUDController.cs:52)
+
+(Filename: Assets/_Project/Scripts/GameplayHUDController.cs Line: 52)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 90
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, 0.85)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 70
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 60
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-2.18, 2.19, -0.93)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[GummyBat] Breached the kitchen defense grid! Recipe ruined!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GummyBatAI:CheckBoundaryCross () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:131)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:58)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 131)
+
+[WaveManager] Registered death of: Enemy_GummyBat_Placeholder(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:RegisterEnemyDeath (UnityEngine.GameObject) (at Assets/_Project/Scripts/Managers/WaveManager.cs:95)
+GummyBatAI:Die (bool) (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:162)
+GummyBatAI:CheckBoundaryCross () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:141)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:58)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 95)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 40
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-2.18, 2.19, 0.95)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 30
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[SugarCube] Auto-collecting sugar cube after 5 seconds of sitting on the board!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs Line: 30)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:31)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 10
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[GummyBat] Attacks defender Enemy_GummyBat_Placeholder(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, -0.85)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+[GummyBat] Attacks defender sugarcane(Clone) for 10 damage!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:100)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 100)
+
+Sugarcane took damage! Remaining Health: 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:TakeDamage (int) (at Assets/_Project/Scripts/Defenders/Defender.cs:64)
+GummyBatAI:PerformAttack () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:107)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:50)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 64)
+
+[SugarCube] Auto-collecting sugar cube after 5 seconds of sitting on the board!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs Line: 30)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:31)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+Sugarcane generated +25 Sugar!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Defender:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Defender.cs:47)
+Defender:Update () (at Assets/_Project/Scripts/Defenders/Defender.cs:39)
+
+(Filename: Assets/_Project/Scripts/Defenders/Defender.cs Line: 47)
+
+[Sugarcane] Successfully generated a sugar cube at position: (-2.18, 2.19, -0.93)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Sugarcane:GenerateSugar () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:72)
+Sugarcane:Update () (at Assets/_Project/Scripts/Defenders/Sugarcane.cs:30)
+
+(Filename: Assets/_Project/Scripts/Defenders/Sugarcane.cs Line: 72)
+
+[LevelProgressManager] Physical sugar cube collected! Adding +25 sugar to wallet.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LevelProgressManager:CollectPhysicalSugar (int) (at Assets/_Project/Scripts/Managers/LevelProgressManager.cs:117)
+SugarCubeCollector:Collect () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:61)
+SugarCubeCollector:Update () (at Assets/_Project/Scripts/Defenders/SugarCubeCollector.cs:46)
+
+(Filename: Assets/_Project/Scripts/Managers/LevelProgressManager.cs Line: 117)
+
+[GummyBat] Breached the kitchen defense grid! Recipe ruined!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+GummyBatAI:CheckBoundaryCross () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:131)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:58)
+
+(Filename: Assets/_Project/Scripts/Enemies/GummyBatAI.cs Line: 131)
+
+[WaveManager] Registered death of: Enemy_GummyBat_Placeholder(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:RegisterEnemyDeath (UnityEngine.GameObject) (at Assets/_Project/Scripts/Managers/WaveManager.cs:95)
+GummyBatAI:Die (bool) (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:162)
+GummyBatAI:CheckBoundaryCross () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:141)
+GummyBatAI:Update () (at Assets/_Project/Scripts/Enemies/GummyBatAI.cs:58)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 95)
+
+[WaveManager] Spawned enemy at (5.00, 0.70, -2.19)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WaveManager:SpawnEnemyInRandomLane () (at Assets/_Project/Scripts/Managers/WaveManager.cs:85)
+WaveManager/<SpawnWaveRoutine>d__13:MoveNext () (at Assets/_Project/Scripts/Managers/WaveManager.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Managers/WaveManager.cs Line: 85)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.351 ms
+	Integration:            307.928 ms
+	Integration of assets:  0.008 ms
+	Thread Wait Time:       0.127 ms
+	Total Operation Time:   315.414 ms
+Unloading 49 unused Assets / (55.5 KB). Loaded Objects now: 9019.
+Memory consumption went from 0.75 GB to 0.75 GB.
+Total: 35.005400 ms (FindLiveObjects: 0.691300 ms CreateObjectMapping: 1.648800 ms MarkObjects: 32.507700 ms  DeleteObjects: 0.155900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+MonoPathRemapper: Attempts to remap: 55055; Successful remaps: 18620
 Serialized file version minimum: 23, current 23
 [LAYOUT] About to save layout C:\Users\kgtur\CandyCrittersTester\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/kgtur/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
@@ -440,11 +2961,21 @@ Input System module state changed to: Shutdown.
 [Physics::Module] Id: 0xf2b8ea05
 [Licensing::IpcConnector] LicenseClient-kgtur-6000.5.2-notifications channel disconnected successfully.
 [Licensing::IpcConnector] LicenseClient-kgtur-6000.5.2 channel disconnected successfully.
+[main 2026-07-20T15:42:21.505Z] Extension host with pid 23744 exited with code: 0, signal: unknown.
+Shut down.
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-debugger-agent: Unable to listen on 5032
+abort_threads: Failed aborting id: 000000000000536C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003654, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000536C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003654, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4880
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1784260525699,"processId":22608,"allocatedMemory":52701630,"memoryLabels":[{"Default":216275},{"Permanent":15516},{"NewDelete":65949},{"Thread":4206712},{"Manager":822024},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":864564},{"Material":24},{"GfxDevice":64760},{"GfxThread":4608},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":164728},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1574468},{"BaseObject":1678793},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":45587},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9740},{"StaticString":3808},{"Utility":2674108},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":17165},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7096},{"WebRequest":12977},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33050108},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":933544},{"CoreStats":13688},{"Identifiers":6768},{"Gui":802808},{"EditorUtility":275963},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4602315},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35345},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3480},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1784562142892,"processId":26824,"allocatedMemory":53407235,"memoryLabels":[{"Default":230611},{"Permanent":15516},{"NewDelete":70389},{"Thread":4208760},{"Manager":822376},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":865968},{"Material":24},{"GfxDevice":69464},{"GfxThread":10752},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":363328},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1645604},{"BaseObject":1813212},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":45591},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9693},{"StaticString":3808},{"Utility":2674005},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":187180},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":6808},{"WebRequest":13179},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33076544},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":999240},{"CoreStats":13688},{"Identifiers":6768},{"Gui":804273},{"EditorUtility":277361},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4605495},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35345},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3480},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
