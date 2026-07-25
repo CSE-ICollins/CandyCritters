@@ -50,7 +50,7 @@ public class UIGradient : BaseMeshEffect
         {
             vh.PopulateUIVertex(ref vertex, i);
             
-            // Where does this specific vertex point live from 0.0 (left edge) to 1.0 (right edge)?
+            
             float normalizedX = (vertex.position.x - minX) / (width == 0 ? 1f : width);
             
             // Sample the exact color from your custom inspector sequence

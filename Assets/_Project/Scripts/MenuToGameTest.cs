@@ -13,11 +13,7 @@ public class MenuToGameTest : MonoBehaviour
     private void ForceLoadGameplay()
     {
         Debug.Log("MenuToGameTest: Time finished. attempting to switch screens");
-        // if (LoadingScreenManager.Instance != null)
-        // {
-        //     Debug.Log("MenuToGameTest: LoadingScreenManager.Instance is valid. Proceeding to load gameplay scene.");
-        //     LoadingScreenManager.Instance.LoadSceneByIndex(1);
-        // }
+        
         SceneManager.LoadScene("Scene02_GameplayGrid");
     }
 

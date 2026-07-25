@@ -21,7 +21,9 @@ public class LevelProgressManager : MonoBehaviour
     private bool isGameOver = false;
 
     private int currentDay = 1;
-    private int currentSugarBalance = 200; 
+    private int currentSugarBalance = 50; 
+    
+    private int maxRecipes = 5;
 
     private void Start()
     {
@@ -32,8 +34,8 @@ public class LevelProgressManager : MonoBehaviour
         PlacementManager.IsPlacementActive = true;
 
         currentDay = PlayerPrefs.GetInt("SavedCurrentDay", 1);
+        currentSugarBalance = PlayerPrefs.GetInt("SavedSugarBalance", 50);
         
-        currentSugarBalance = 200;
         PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
         PlayerPrefs.Save();
 
@@ -64,10 +66,7 @@ public class LevelProgressManager : MonoBehaviour
             TriggerDayVictory();
         }
 
-        if (Keyboard.current != null && Keyboard.current.kKey.wasPressedThisFrame)
-        {
-            AddRuinedRecipe();
-        }
+       
     }
 
     public void AddRuinedRecipe()
@@ -77,7 +76,7 @@ public class LevelProgressManager : MonoBehaviour
         currentRuinedCount++;
         UpdateRecipeUI();
 
-        if (currentRuinedCount >= 20)
+        if (currentRuinedCount >= maxRecipes)
         {
             TriggerDayFailure();
         }
@@ -87,7 +86,7 @@ public class LevelProgressManager : MonoBehaviour
     {
         if (ruinedTextDisplay != null)
         {
-            ruinedTextDisplay.text = $"{currentRuinedCount} / 20";
+            ruinedTextDisplay.text = $"{currentRuinedCount} / {maxRecipes}";
         }
     }
 
@@ -97,6 +96,11 @@ public class LevelProgressManager : MonoBehaviour
         {
             sugarTextDisplay.text = currentSugarBalance.ToString();
         }
+    }
+
+    public bool HasEnoughSugar(int amount)
+    {
+        return currentSugarBalance >= amount;
     }
 
     public void AdjustSugarBalance(int amount)
@@ -114,7 +118,6 @@ public class LevelProgressManager : MonoBehaviour
     {
         if (isGameOver) return;
 
-        Debug.Log($"[LevelProgressManager] Physical sugar cube collected! Adding +{amount} sugar to wallet.");
         AdjustSugarBalance(amount);
     }
 
@@ -125,7 +128,7 @@ public class LevelProgressManager : MonoBehaviour
 
         int finalizedDayJustWon = currentDay;
         
-        int savedRecipes = 20 - currentRuinedCount; 
+        int savedRecipes = maxRecipes - currentRuinedCount; 
         int liveScoreCalculated = savedRecipes * 500; 
         int moneyEarnedCalculated = savedRecipes * 10; 
 
@@ -139,7 +142,7 @@ public class LevelProgressManager : MonoBehaviour
 
         if (uiManager != null)
         {
-            uiManager.DisplayVictory(finalizedDayJustWon, liveScoreCalculated, savedRecipes, 20, moneyEarnedCalculated);
+            uiManager.DisplayVictory(finalizedDayJustWon, liveScoreCalculated, savedRecipes, maxRecipes, moneyEarnedCalculated);
         }
     }
 
@@ -156,8 +159,6 @@ public class LevelProgressManager : MonoBehaviour
 
     public void AdvanceToNextDay()
     {
-        Debug.Log("[LevelProgressManager] Progressing game state. Loading the next day layout scene...");
-
         Time.timeScale = 1f;
 
         if (LoadingScreenManager.Instance != null)
@@ -174,6 +175,5 @@ public class LevelProgressManager : MonoBehaviour
     public void ResetSavedData()
     {
         PlayerPrefs.DeleteAll();
-        Debug.Log("Saved game data wiped! Next launch starts fresh at Day 1 with 200 Sugar.");
     }
 }

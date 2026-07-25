@@ -4,20 +4,20 @@ using TMPro;
 
 public class GameplayHUDController : MonoBehaviour
 {
-    [Header("Timer Settings")]
+    [Header("Timer & Day Settings")]
     [SerializeField] private Slider timerSlider;
     [SerializeField] private TextMeshProUGUI dayText;
     public float dayDurationISeconds = 60f;
     private float timeRemaining;
 
     [Header("Counter Text References")]
-    // [SerializeField] private TextMeshProUGUI sugarText;
     [SerializeField] private TextMeshProUGUI moneyText;
     [SerializeField] private TextMeshProUGUI ruinedRecipesText;
 
-    // private int currentMoney = 0;
-    // private int currentRuined = 0;
-    // private int maxRuined = 20;
+    [Header("Pause Menu UI")]
+    [SerializeField] private GameObject pauseCanvas; 
+
+    private bool isPaused = false;
 
     private void Start()
     {
@@ -27,10 +27,19 @@ public class GameplayHUDController : MonoBehaviour
             timerSlider.maxValue = dayDurationISeconds;
             timerSlider.value = dayDurationISeconds;
         }
+        
+        // Ensure Pause Menu is closed at start
+        if (pauseCanvas != null)
+        {
+            pauseCanvas.SetActive(false);
+        }
+
         Invoke(nameof(UpdateHUDVisuals), 0.1f); 
     }
+
     private void Update()
     {
+        
         if (timeRemaining > 0)
         {
             timeRemaining -= Time.deltaTime;
@@ -39,19 +48,11 @@ public class GameplayHUDController : MonoBehaviour
                 timerSlider.value = timeRemaining;
             }
         }
-        else
+
+        // 2. Hotkey for Pause Menu (ESC or P key)
+        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P))
         {
-           Debug.Log("GameplayHUDController: Day timer has expired. Triggering end-of-day logic.");
-           if (ProgressionLoopManager.Instance != null)
-           {
-               ProgressionLoopManager.Instance.AdvanceDay();
-               Debug.Log($"GameplayHUDController: Advanced to Day {ProgressionLoopManager.Instance.GetCurrentDay()}.");
-           }
-           else
-           {
-               Debug.LogError("GameplayHUDController: ProgressionLoopManager.Instance is null. Cannot advance day.");
-           }
-           timeRemaining = dayDurationISeconds; // Reset timer for next day
+            TogglePause();
         }
     }
 
@@ -61,21 +62,52 @@ public class GameplayHUDController : MonoBehaviour
         {
             dayText.text = "Day " + ProgressionLoopManager.Instance.GetCurrentDay().ToString("D3");
             moneyText.text = "$" + ProgressionLoopManager.Instance.GetMoney().ToString("D3");
-            //sugarText.text = ProgressionLoopManager.Instance.CurrentSugar.ToString("D3");
-            ruinedRecipesText.text = ProgressionLoopManager.Instance.GetRuinedRecipes() + " / 20";
+            ruinedRecipesText.text = ProgressionLoopManager.Instance.GetRuinedRecipes() + " / 5";
         }
         else
         {
             dayText.text = "Day 001";
             moneyText.text = "$000";
-            ruinedRecipesText.text = "0 / 20";
-            Debug.LogWarning("hud waiting for progrssion loop manager to load from main menu...");
+            ruinedRecipesText.text = "0 / 5";
+            Debug.LogWarning("hud waiting for progression loop manager to load from main menu...");
         }
-
-        
     }
 
+    // Call this to reset the visual timer bar when a new Day actually starts
+    public void ResetDayTimer()
+    {
+        timeRemaining = dayDurationISeconds;
+        if (timerSlider != null)
+        {
+            timerSlider.value = dayDurationISeconds;
+        }
+    }
 
+    // --- PAUSE MENU LOGIC ---
 
+    public void TogglePause()
+    {
+        if (isPaused)
+        {
+            ResumeGame();
+        }
+        else
+        {
+            PauseGame();
+        }
+    }
 
- }
+    public void PauseGame()
+    {
+        isPaused = true;
+        if (pauseCanvas != null) pauseCanvas.SetActive(true);
+        Time.timeScale = 0f; // Freeze physics, movement & spawns
+    }
+
+    public void ResumeGame()
+    {
+        isPaused = false;
+        if (pauseCanvas != null) pauseCanvas.SetActive(false);
+        Time.timeScale = 1f; // Resume normal speed
+    }
+}

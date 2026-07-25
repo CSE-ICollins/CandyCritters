@@ -13,6 +13,7 @@ public class LoadingScreenManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI progressTextPercent;
 
     private static string targetSceneName = "Scene02_GameplayGrid"; 
+    private bool isLoading = false;
 
     private void Awake()
     {
@@ -28,26 +29,36 @@ public class LoadingScreenManager : MonoBehaviour
         }
     }
 
-    private void Start()
-    {
-        if (SceneManager.GetActiveScene().name == "Scene00_LoadingScreen")
-        {
-            StartCoroutine(LoadTargetSceneAsynchronously());
-        }
-    }
-
     public void InitiateLoadSequence(string sceneNameToLoad)
     {
+        if (isLoading) return; // Prevent double trigger
+        
         targetSceneName = sceneNameToLoad;
-        SceneManager.LoadScene("Scene00_LoadingScreen");
-        StartCoroutine(LoadTargetSceneAsynchronously());
+        StartCoroutine(SwitchToLoadingSceneRoutine());
+    }
+
+    private IEnumerator SwitchToLoadingSceneRoutine()
+    {
+        isLoading = true;
+
+        
+        AsyncOperation loadLoadingScene = SceneManager.LoadSceneAsync("Scene00_LoadingScreen");
+        
+        while (!loadLoadingScene.isDone)
+        {
+            yield return null;
+        }
+
+        
+        FindLoadingSceneUIElements();
+        yield return StartCoroutine(LoadTargetSceneAsynchronously());
+
+        isLoading = false;
     }
 
     private IEnumerator LoadTargetSceneAsynchronously()
     {
-        yield return new WaitForSeconds(0.3f);
-
-        FindLoadingSceneUIElements();
+        yield return new WaitForSeconds(0.1f);
 
         AsyncOperation operation = SceneManager.LoadSceneAsync(targetSceneName);
         operation.allowSceneActivation = false; 
@@ -56,7 +67,7 @@ public class LoadingScreenManager : MonoBehaviour
 
         while (fakeProgress < 1f)
         {
-            fakeProgress += Time.deltaTime * 0.3f; 
+            fakeProgress += Time.deltaTime * 0.5f; 
             float smoothProgress = Mathf.Clamp01(fakeProgress);
 
             if (loadingProgressBar != null)
@@ -82,14 +93,7 @@ public class LoadingScreenManager : MonoBehaviour
 
     private void FindLoadingSceneUIElements()
     {
-        if (loadingProgressBar == null)
-        {
-            loadingProgressBar = Object.FindAnyObjectByType<Slider>();
-        }
-
-        if (progressTextPercent == null)
-        {
-            progressTextPercent = Object.FindAnyObjectByType<TextMeshProUGUI>();
-        }
+        loadingProgressBar = Object.FindAnyObjectByType<Slider>();
+        progressTextPercent = Object.FindAnyObjectByType<TextMeshProUGUI>();
     }
 }

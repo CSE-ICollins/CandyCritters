@@ -4,26 +4,21 @@ using UnityEngine;
 
 public class WaveManager : MonoBehaviour
 {
-    // Singleton Instance so GummyBatAI can talk to it
     public static WaveManager Instance { get; private set; }
 
     [Header("Enemy Prefabs")]
-    [Tooltip("The Gummy Bat placeholder cube prefab.")]
-    [SerializeField] private GameObject gummyBatPrefab;
+    [Tooltip("Add all enemy prefabs that can spawn during waves (e.g., GummyBat, SmoresIsopod)")]
+    [SerializeField] private List<GameObject> enemyPrefabs = new List<GameObject>();
 
     [Header("Spawn Position Settings")]
-    [Tooltip("Where along the X-axis the enemies spawn.")]
     [SerializeField] private float spawnXCoordinate = 5f;
-    
-    [Tooltip("The exact Y height of your cutting board surface (0.295f).")]
     [SerializeField] private float spawnYHeight = 0.295f;
 
     [Header("Lane Setup (Z Coordinates)")]
-    [Tooltip("Add the exact Z-positions of each lane here (e.g. -1.5, 0, 1.5). The wave spawner will choose randomly from this list.")]
     [SerializeField] private List<float> laneZCoordinates = new List<float>() { -1.5f, 0f, 1.5f };
 
     [Header("Wave Timing Settings")]
-    [Tooltip("How many seconds between enemy spawns.")]
+    [SerializeField] private float initialWaveDelay = 10f;
     [SerializeField] private float baseSpawnInterval = 5f;
 
     private bool isSpawning = true;
@@ -31,7 +26,6 @@ public class WaveManager : MonoBehaviour
 
     private void Awake()
     {
-        // Setup Singleton
         if (Instance == null)
         {
             Instance = this;
@@ -49,7 +43,7 @@ public class WaveManager : MonoBehaviour
 
     private IEnumerator SpawnWaveRoutine()
     {
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSeconds(initialWaveDelay);
 
         while (isSpawning)
         {
@@ -60,9 +54,9 @@ public class WaveManager : MonoBehaviour
 
     private void SpawnEnemyInRandomLane()
     {
-        if (gummyBatPrefab == null)
+        if (enemyPrefabs == null || enemyPrefabs.Count == 0)
         {
-            Debug.LogError("[WaveManager] Gummy Bat Prefab is missing!");
+            Debug.LogError("[WaveManager] No enemy prefabs assigned in the Inspector!");
             return;
         }
 
@@ -72,20 +66,26 @@ public class WaveManager : MonoBehaviour
             return;
         }
 
-        // Pick a random Z coordinate from our Inspector list
+        // 1. Pick a random lane Z position
         float targetZ = laneZCoordinates[Random.Range(0, laneZCoordinates.Count)];
-
-        // Calculate spawn position using the perfect board height
         Vector3 spawnPosition = new Vector3(spawnXCoordinate, spawnYHeight, targetZ);
 
-        // Spawn!
-        GameObject spawnedEnemy = Instantiate(gummyBatPrefab, spawnPosition, Quaternion.identity);
+        // 2. Pick a random enemy prefab from the list
+        GameObject randomEnemyPrefab = enemyPrefabs[Random.Range(0, enemyPrefabs.Count)];
+
+        if (randomEnemyPrefab == null)
+        {
+            Debug.LogError("[WaveManager] Selected an empty/null enemy slot in enemyPrefabs list!");
+            return;
+        }
+
+        // 3. Instantiate the selected enemy
+        GameObject spawnedEnemy = Instantiate(randomEnemyPrefab, spawnPosition, Quaternion.identity);
         activeEnemies.Add(spawnedEnemy);
         
-        Debug.Log($"[WaveManager] Spawned enemy at {spawnPosition}");
+        Debug.Log($"[WaveManager] Spawned {spawnedEnemy.name} at {spawnPosition}");
     }
 
-    // This is the function GummyBatAI was trying to find!
     public void RegisterEnemyDeath(GameObject enemy)
     {
         if (activeEnemies.Contains(enemy))

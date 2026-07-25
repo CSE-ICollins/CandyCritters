@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class Sugarcane : MonoBehaviour
@@ -9,9 +10,16 @@ public class Sugarcane : MonoBehaviour
     [Tooltip("How many seconds between each sugar generation")]
     [SerializeField] private float generationInterval = 5f;
 
-    [Tooltip("How high and far the sugar cube gets tossed")]
+    [Header("Physics Toss Settings")]
+    [Tooltip("How high the sugar cube gets tossed upward")]
     [SerializeField] private float tossForceUp = 3f;
+
+    [Tooltip("How far sideways the sugar cube can drift")]
     [SerializeField] private float tossForceSide = 1.5f;
+
+    [Header("Ground Constraints")]
+    [Tooltip("The exact Y world position of your floor/lawn surface")]
+    [SerializeField] private float floorY = 0f;
 
     private float generationTimer;
 
@@ -47,7 +55,7 @@ public class Sugarcane : MonoBehaviour
             return;
         }
 
-        // Always spawn elevated strictly in WORLD UP (Vector3.up) so it never clips under tiles
+        // Spawn elevated in World Up so it never clips under tiles
         Vector3 spawnPoint = transform.position + (Vector3.up * 1.2f); 
         
         GameObject spawnedSugar = Instantiate(sugarCubePrefab, spawnPoint, Quaternion.identity);
@@ -55,14 +63,19 @@ public class Sugarcane : MonoBehaviour
         Rigidbody rb = spawnedSugar.GetComponent<Rigidbody>();
         if (rb != null)
         {
+            // Lock rotation so the sugar cube doesn't tumble or roll away
+            rb.constraints = RigidbodyConstraints.FreezeRotation;
+
             float randomX = Random.Range(-1f, 1f) * tossForceSide;
             float randomZ = Random.Range(-1f, 1f) * tossForceSide;
 
-            // Force pure World Up for the arc jump so rotationCorrection doesn't throw it into the floor
             Vector3 tossVector = new Vector3(randomX, tossForceUp, randomZ);
 
-            rb.isKinematic = false; // Ensure physics is active
+            rb.isKinematic = false; // Activate physics for the launch
             rb.AddForce(tossVector, ForceMode.Impulse);
+
+            // Launch routine on the spawned cube to monitor its flight & enforce landing
+            StartCoroutine(MonitorSugarLanding(spawnedSugar, rb));
         }
         else
         {
@@ -70,5 +83,41 @@ public class Sugarcane : MonoBehaviour
         }
 
         Debug.Log("[Sugarcane] Successfully generated a sugar cube at position: " + spawnPoint);
+    }
+
+    private IEnumerator MonitorSugarLanding(GameObject sugarCube, Rigidbody rb)
+    {
+        bool hasLanded = false;
+
+        while (!hasLanded)
+        {
+            // If player collected the cube mid-air, exit gracefully
+            if (sugarCube == null) yield break;
+
+            // Catch condition 1: Cube hits or falls below floor level
+            if (sugarCube.transform.position.y <= floorY)
+            {
+                hasLanded = true;
+            }
+
+            yield return null;
+        }
+
+        // Final landing cleanup
+        if (sugarCube != null)
+        {
+            // Snap Y flush to the lawn level
+            Vector3 safePosition = sugarCube.transform.position;
+            safePosition.y = floorY;
+            sugarCube.transform.position = safePosition;
+
+            // Freeze physics so it remains stationary on the floor
+            if (rb != null)
+            {
+                rb.linearVelocity = Vector3.zero;
+                rb.angularVelocity = Vector3.zero;
+                rb.isKinematic = true;
+            }
+        }
     }
 }

@@ -13,10 +13,10 @@ TagManager:
   - UI
   - GridTile
   - Selector
-  - 
-  - 
-  - 
-  - 
+  - Enemy
+  - onBoard
+  - projectile
+  - SugarPickUp
   - 
   - 
   - 

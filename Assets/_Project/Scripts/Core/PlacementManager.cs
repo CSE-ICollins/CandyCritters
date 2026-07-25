@@ -16,9 +16,27 @@ public class PlacementManager : MonoBehaviour
     [Header("Hover Highlight Settings")]
     [SerializeField] private Color highlightColor = new Color(0f, 0.5f, 1f, 0.4f);
 
+    [Header("Layer Mask Settings")]
+    [SerializeField] private LayerMask ignoreLayers;
+
     public static bool IsPlacementActive = true; 
 
     private MeshRenderer lastHoveredRenderer;
+    private int raycastMask;
+
+    private void Awake()
+    {
+        // Ignore the "onBoard" layer automatically
+        int onBoardLayer = LayerMask.NameToLayer("onBoard");
+        if (onBoardLayer != -1)
+        {
+            raycastMask = ~(1 << onBoardLayer);
+        }
+        else
+        {
+            raycastMask = ~0; // Default to all layers if "onBoard" doesn't exist
+        }
+    }
 
     private void Update()
     {
@@ -63,7 +81,7 @@ public class PlacementManager : MonoBehaviour
         Ray ray = Camera.main.ScreenPointToRay(mousePosition);
         RaycastHit hit;
 
-        if (Physics.Raycast(ray, out hit))
+        if (Physics.Raycast(ray, out hit, 100f, raycastMask))
         {
             if (hit.collider.gameObject.name.Contains("GridTileVisual"))
             {
@@ -104,7 +122,7 @@ public class PlacementManager : MonoBehaviour
         Ray ray = Camera.main.ScreenPointToRay(mousePosition);
         RaycastHit hit;
 
-        if (Physics.Raycast(ray, out hit))
+        if (Physics.Raycast(ray, out hit, 100f, raycastMask))
         {
             if (hit.collider.gameObject.name.Contains("GridTileVisual"))
             {
@@ -144,7 +162,7 @@ public class PlacementManager : MonoBehaviour
                         defenderScript.SetupPlacement(targetNode.row, targetNode.column);
                     }
 
-                    // Safely notify ANY attached script (e.g. Sugarcane/SugarProducer) that placement is complete
+                    // Notify ANY attached script (e.g. Sugarcane/SugarProducer) that placement is complete
                     newDefender.SendMessage("OnDefenderPlaced", SendMessageOptions.DontRequireReceiver);
 
                     targetNode.isOccupied = true;

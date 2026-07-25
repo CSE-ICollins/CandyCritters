@@ -22,14 +22,14 @@ public class GridNode
 public class GridManager : MonoBehaviour
 {
     // --- SINGLETON PATTERN ---
-    // This allows other scripts (like WaveManager or PlacementManager) to find the grid instantly!
+    // This allows other scripts (like WaveManager or PlacementManager) to find the grid instantly
     public static GridManager Instance { get; private set; }
 
     [Header("Grid Layout Dimensions")]
     [SerializeField] private int rows = 8;
     [SerializeField] private int columns = 16;
 
-    // --- PUBLIC ACCESSORS ---
+    
     // Exposes the row and column counts to external scripts so WaveManager can read "GridHeight"
     public int GridHeight => rows;
     public int GridWidth => columns;
@@ -44,7 +44,7 @@ public class GridManager : MonoBehaviour
     [Header("Visual Blueprint")]
     [SerializeField] private GameObject tilePrefab;
 
-    // The master 2D array data grid that other scripts can read!
+    // The master 2D array data grid that other scripts can read
     private GridNode[,] gridMatrix;
 
     private void Awake()
@@ -95,7 +95,7 @@ public class GridManager : MonoBehaviour
                 Vector3 spawnPos = startPos + worldOffset;
                 spawnPos.y = startPos.y + 0.02f;
 
-                // 1. Store this exact position into our data matrix map!
+                
                 gridMatrix[r, c] = new GridNode(spawnPos, r, c);
 
                 if (tilePrefab != null)
@@ -115,7 +115,7 @@ public class GridManager : MonoBehaviour
         Debug.Log("Gameplay Logic Grid Matrix successfully generated!");
     }
 
-    // A helper function we can call later to find a node by row/col coordinates
+    // function to find a node by row/col coordinates
     public GridNode GetNode(int row, int col)
     {
         if (row >= 0 && row < rows && col >= 0 && col < columns)

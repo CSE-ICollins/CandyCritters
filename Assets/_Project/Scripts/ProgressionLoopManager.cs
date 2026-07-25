@@ -68,6 +68,6 @@ public class ProgressionLoopManager : MonoBehaviour
     private void TriggerGameOver()
     {
         Debug.Log("The shop has been forced to close down! Game Over!");
-        //this will link up to lose screen canvas transition later
+        
     }
 }

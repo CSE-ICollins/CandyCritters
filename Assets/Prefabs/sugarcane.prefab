@@ -68,6 +68,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: sugarcane
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 317d929b7df8ca1459ef65109bd55204, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -100,10 +104,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Defender
   unitName: Sugarcane
-  unitType: 1
-  health: 100
-  sugarProductionAmount: 25
-  productionInterval: 10
+  unitType: 2
+  health: 50
+  damageColor: {r: 1, g: 0, b: 0, a: 1}
+  damageFlashDuration: 0.15
+  sugarProductionAmount: 0
+  productionInterval: 0
+  projectilePrefab: {fileID: 0}
+  firePoint: {fileID: 0}
+  attackInterval: 0
+  attackRange: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 256
 --- !u!114 &-1467171050541391308
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -139,5 +152,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.052581906, y: 0.053176437, z: 0.2314373}
-  m_Center: {x: 0.005365491, y: -0.0025826283, z: -0.09693333}
+  m_Size: {x: 0.11983842, y: 0.09214184, z: 0.2314373}
+  m_Center: {x: 0.0029283166, y: -0.006426797, z: -0.09693333}
