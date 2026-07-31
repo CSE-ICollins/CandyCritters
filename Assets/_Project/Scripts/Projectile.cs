@@ -15,22 +15,22 @@ public class Projectile : MonoBehaviour
 
     private void Start()
     {
-        // Automatically destroy after lifeTime seconds
+    
         Destroy(gameObject, lifeTime);
     }
 
     private void Update()
     {
-        // Move straight forward in the direction the projectile is oriented
+        
         transform.position += transform.forward * speed * Time.deltaTime;
 
-        // Visual spin rotation
+        
         transform.Rotate(spinAxis * spinSpeed * Time.deltaTime, Space.Self);
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        // Verify collision with an Enemy
+        
         if (other.gameObject.layer == LayerMask.NameToLayer("Enemy") || other.CompareTag("Enemy"))
         {
             Debug.Log($"[Projectile] Hit target: {other.name}");
@@ -41,7 +41,7 @@ public class Projectile : MonoBehaviour
                 croc.TakeDamage(damage);
             }
 
-            // Destroy projectile upon hitting the enemy
+            
             Destroy(gameObject);
         }
     }

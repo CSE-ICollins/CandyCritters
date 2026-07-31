@@ -14,24 +14,45 @@ public class CrocodileAI : MonoBehaviour
     [SerializeField] private float attackRange = 0.5f;
     [SerializeField] private LayerMask defenderLayer;
 
+    [Header("Rewards & Visual Feedback")]
+    [SerializeField] private int killRewardSugar = 15;
+    [Tooltip("Percentage chance (0 to 100) that this enemy drops sugar upon death.")]
+    [Range(0f, 100f)]
+    [SerializeField] private float dropChancePercentage = 100f; 
+    [Tooltip("World-space UI prefab with FloatingRewardText component")]
+    [SerializeField] private GameObject floatingTextPrefab;
+    [SerializeField] private float textSpawnYOffset = 1.0f;
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip crocodileDeathSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float deathSoundVolume = 0.08f; 
+
     [Header("Boundary Rules")]
     [SerializeField] private float boundaryLimit = -6f;
 
     [Header("Visual Feedback")]
-    [SerializeField] private Color tintColor = new Color(1f, 0.2f, 0.2f, 1f); // Bright Red Tint
+    [SerializeField] private Color tintColor = new Color(1f, 0.2f, 0.2f, 1f);
     [SerializeField] private float flashDuration = 0.15f;
+    
+    
+    [SerializeField] private GameObject confettiPrefab;
+    [SerializeField] private Transform effectSpawnPoint;
+    [SerializeField] private float confettiYOffset = 1.0f;
+    [SerializeField] private float confettiLifetime = 1.0f;
+    
 
     private float currentHealth;
     private float attackTimer = 0f;
     private GameObject currentTargetDefender;
     private bool isAttacking = false;
 
-    // References for Tinting
+    
     private Renderer[] renderers;
     private MaterialPropertyBlock propertyBlock;
     private Coroutine flashCoroutine;
 
-    // Property Names for URP & Built-in Shaders
+    
     private static readonly int BaseColorID = Shader.PropertyToID("_BaseColor");
     private static readonly int ColorID = Shader.PropertyToID("_Color");
     private static readonly int EmissionColorID = Shader.PropertyToID("_EmissionColor");
@@ -41,7 +62,7 @@ public class CrocodileAI : MonoBehaviour
         currentHealth = maxHealth;
         moveDirection = moveDirection.normalized;
 
-        // Cache all child renderers
+        
         renderers = GetComponentsInChildren<Renderer>();
         propertyBlock = new MaterialPropertyBlock();
     }
@@ -149,10 +170,10 @@ public class CrocodileAI : MonoBehaviour
 
     private IEnumerator FlashRedTint()
     {
-        // Apply Red Tint/Emission via MaterialPropertyBlock
+        
         propertyBlock.SetColor(BaseColorID, tintColor);
         propertyBlock.SetColor(ColorID, tintColor);
-        propertyBlock.SetColor(EmissionColorID, Color.red * 2f); // Glow boost
+        propertyBlock.SetColor(EmissionColorID, Color.red * 2f); 
 
         for (int i = 0; i < renderers.Length; i++)
         {
@@ -161,7 +182,7 @@ public class CrocodileAI : MonoBehaviour
 
         yield return new WaitForSeconds(flashDuration);
 
-        // Reset PropertyBlock back to original mesh tinting
+        
         propertyBlock.Clear();
         for (int i = 0; i < renderers.Length; i++)
         {
@@ -178,10 +199,54 @@ public class CrocodileAI : MonoBehaviour
 
         if (wasDefeatedByPlayer)
         {
-            LevelProgressManager progressManager = Object.FindAnyObjectByType<LevelProgressManager>();
-            if (progressManager != null)
+            
+            float roll = Random.Range(0f, 100f);
+
+            if (roll <= dropChancePercentage)
             {
-                progressManager.AdjustSugarBalance(15);
+                
+                LevelProgressManager progressManager = Object.FindAnyObjectByType<LevelProgressManager>();
+                if (progressManager != null)
+                {
+                    progressManager.AdjustSugarBalance(killRewardSugar);
+                }
+
+                
+                if (floatingTextPrefab != null)
+                {
+                    Vector3 spawnPos = transform.position + Vector3.up * textSpawnYOffset;
+                    spawnPos.x += Random.Range(-0.2f, 0.2f); 
+
+                    GameObject textInstance = Instantiate(floatingTextPrefab, spawnPos, Quaternion.identity);
+                    if (textInstance.TryGetComponent<FloatingRewardText>(out var rewardText))
+                    {
+                        rewardText.Setup(killRewardSugar);
+                    }
+                }
+            }
+
+            
+            if (SoundFXManager.Instance != null && crocodileDeathSound != null)
+            {
+                SoundFXManager.Instance.PlaySoundFXClip(crocodileDeathSound, transform, deathSoundVolume);
+            }
+            
+            
+            if (confettiPrefab != null)
+            {
+                Vector3 spawnPosition = (effectSpawnPoint != null) 
+                    ? effectSpawnPoint.position 
+                    : transform.position + Vector3.up * confettiYOffset;
+
+                GameObject confettiInstance = Instantiate(confettiPrefab, spawnPosition, Quaternion.identity);
+
+                Animator confettiAnim = confettiInstance.GetComponent<Animator>();
+                if (confettiAnim != null)
+                {
+                    confettiAnim.Play(0, -1, 0f);
+                }
+
+                Destroy(confettiInstance, confettiLifetime);
             }
         }
 

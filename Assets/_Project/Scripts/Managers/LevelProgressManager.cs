@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.InputSystem; 
 
 public class LevelProgressManager : MonoBehaviour
 {
@@ -12,30 +11,53 @@ public class LevelProgressManager : MonoBehaviour
     [SerializeField] private Slider timerSlider;
     [SerializeField] private float dayDurationInSeconds = 60f; 
 
+    [Header("Overtime Settings")]
+    [SerializeField] private string enemyTag = "Enemy";
+
     [Header("Live Text UI Displays")]
-    [SerializeField] private TextMeshProUGUI ruinedTextDisplay;
+    [SerializeField] private TextMeshProUGUI recipeTextDisplay; 
     [SerializeField] private TextMeshProUGUI sugarTextDisplay;
 
     private float currentTimerValue = 0f;
-    private int currentRuinedCount = 0;
     private bool isGameOver = false;
+    private bool isWaitingForEnemiesToDie = false;
 
     private int currentDay = 1;
-    private int currentSugarBalance = 50; 
+    private int currentSugarBalance = 200; 
     
-    private int maxRecipes = 5;
+    private int maxRecipes = 3;
+    private int currentRecipesRemaining = 3;
+
+    
+    private int totalSavedRecipesAccumulated = 0;
+
+    private void Awake()
+    {
+        if (uiManager == null)
+        {
+            uiManager = FindAnyObjectByType<UIManager>(FindObjectsInactive.Exclude);
+        }
+
+        currentDay = PlayerPrefs.GetInt("SavedCurrentDay", 1);
+        currentSugarBalance = PlayerPrefs.GetInt("SavedSugarBalance", 200);
+        
+        
+        totalSavedRecipesAccumulated = PlayerPrefs.GetInt("SavedTotalRecipesSaved", 0);
+
+        int currentWeek = ((currentDay - 1) / 7) + 1;
+        maxRecipes = currentWeek + 2; 
+        currentRecipesRemaining = maxRecipes;
+    }
 
     private void Start()
     {
         isGameOver = false;
+        isWaitingForEnemiesToDie = false;
         currentTimerValue = 0f;
         Time.timeScale = 1f; 
 
         PlacementManager.IsPlacementActive = true;
 
-        currentDay = PlayerPrefs.GetInt("SavedCurrentDay", 1);
-        currentSugarBalance = PlayerPrefs.GetInt("SavedSugarBalance", 50);
-        
         PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
         PlayerPrefs.Save();
 
@@ -48,35 +70,73 @@ public class LevelProgressManager : MonoBehaviour
 
         UpdateRecipeUI();
         UpdateSugarUI();
+
+        if (uiManager != null)
+        {
+            uiManager.UpdateHUDDayText(currentDay);
+        }
+    }
+
+    private void LateUpdate()
+    {
+        if (Time.frameCount <= 2)
+        {
+            UpdateRecipeUI();
+            UpdateSugarUI();
+        }
     }
 
     private void Update()
     {
         if (isGameOver) return;
 
-        currentTimerValue += Time.deltaTime;
         
-        if (timerSlider != null)
+        if (currentTimerValue < dayDurationInSeconds)
         {
-            timerSlider.value = dayDurationInSeconds - currentTimerValue;
+            currentTimerValue += Time.deltaTime;
+            
+            if (timerSlider != null)
+            {
+                timerSlider.value = dayDurationInSeconds - currentTimerValue;
+            }
+
+            if (currentTimerValue >= dayDurationInSeconds)
+            {
+                currentTimerValue = dayDurationInSeconds;
+                if (timerSlider != null) timerSlider.value = 0f;
+
+                isWaitingForEnemiesToDie = true;
+
+                if (WaveManager.Instance != null)
+                {
+                    WaveManager.Instance.StopSpawning();
+                }
+            }
         }
 
-        if (currentTimerValue >= dayDurationInSeconds)
+        
+        if (isWaitingForEnemiesToDie)
         {
-            TriggerDayVictory();
-        }
+            int remainingEnemies = GameObject.FindGameObjectsWithTag(enemyTag).Length;
 
-       
+            if (remainingEnemies == 0)
+            {
+                isWaitingForEnemiesToDie = false;
+                TriggerDayVictory();
+            }
+        }
     }
 
     public void AddRuinedRecipe()
     {
         if (isGameOver) return;
 
-        currentRuinedCount++;
+        currentRecipesRemaining--;
+        if (currentRecipesRemaining < 0) currentRecipesRemaining = 0;
+
         UpdateRecipeUI();
 
-        if (currentRuinedCount >= maxRecipes)
+        if (currentRecipesRemaining <= 0)
         {
             TriggerDayFailure();
         }
@@ -84,9 +144,9 @@ public class LevelProgressManager : MonoBehaviour
 
     private void UpdateRecipeUI()
     {
-        if (ruinedTextDisplay != null)
+        if (recipeTextDisplay != null)
         {
-            ruinedTextDisplay.text = $"{currentRuinedCount} / {maxRecipes}";
+            recipeTextDisplay.text = $"{currentRecipesRemaining} / {maxRecipes}";
         }
     }
 
@@ -94,8 +154,21 @@ public class LevelProgressManager : MonoBehaviour
     {
         if (sugarTextDisplay != null)
         {
-            sugarTextDisplay.text = currentSugarBalance.ToString();
+            sugarTextDisplay.text = FormatAmount(currentSugarBalance);
         }
+    }
+
+    public string FormatAmount(int amount)
+    {
+        if (amount >= 1_000_000)
+        {
+            return (amount / 1_000_000f).ToString("0.#") + "M";
+        }
+        if (amount >= 1_000)
+        {
+            return (amount / 1_000f).ToString("0.#") + "k";
+        }
+        return amount.ToString();
     }
 
     public bool HasEnoughSugar(int amount)
@@ -109,9 +182,16 @@ public class LevelProgressManager : MonoBehaviour
         if (currentSugarBalance < 0) currentSugarBalance = 0;
         
         UpdateSugarUI();
-        
-        PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
-        PlayerPrefs.Save();
+
+        if (ProgressionLoopManager.Instance != null)
+        {
+            ProgressionLoopManager.Instance.SetMoney(currentSugarBalance);
+        }
+        else
+        {
+            PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
+            PlayerPrefs.Save();
+        }
     }
 
     public void CollectPhysicalSugar(int amount = 25)
@@ -127,22 +207,31 @@ public class LevelProgressManager : MonoBehaviour
         PlacementManager.IsPlacementActive = false;
 
         int finalizedDayJustWon = currentDay;
+        int savedThisDay = currentRecipesRemaining; 
         
-        int savedRecipes = maxRecipes - currentRuinedCount; 
-        int liveScoreCalculated = savedRecipes * 500; 
-        int moneyEarnedCalculated = savedRecipes * 10; 
+        
+        totalSavedRecipesAccumulated += savedThisDay;
 
+        int moneyEarnedCalculated = savedThisDay * 10; 
         currentSugarBalance += moneyEarnedCalculated;
 
-        currentDay++;
         
-        PlayerPrefs.SetInt("SavedCurrentDay", currentDay);
-        PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
-        PlayerPrefs.Save(); 
+        PlayerPrefs.SetInt("SavedTotalRecipesSaved", totalSavedRecipesAccumulated);
+
+        if (ProgressionLoopManager.Instance != null)
+        {
+            ProgressionLoopManager.Instance.AddMoney(moneyEarnedCalculated);
+        }
+        else
+        {
+            PlayerPrefs.SetInt("SavedSugarBalance", currentSugarBalance);
+            PlayerPrefs.Save(); 
+        }
 
         if (uiManager != null)
         {
-            uiManager.DisplayVictory(finalizedDayJustWon, liveScoreCalculated, savedRecipes, maxRecipes, moneyEarnedCalculated);
+            
+            uiManager.DisplayVictory(finalizedDayJustWon, currentSugarBalance, totalSavedRecipesAccumulated);
         }
     }
 
@@ -153,21 +242,8 @@ public class LevelProgressManager : MonoBehaviour
         
         if (uiManager != null)
         {
-            uiManager.DisplayLoss(currentDay);
-        }
-    }
-
-    public void AdvanceToNextDay()
-    {
-        Time.timeScale = 1f;
-
-        if (LoadingScreenManager.Instance != null)
-        {
-            LoadingScreenManager.Instance.InitiateLoadSequence("Scene02_GameplayGrid");
-        }
-        else
-        {
-            UnityEngine.SceneManagement.SceneManager.LoadScene("Scene02_GameplayGrid");
+            int recipesRuined = maxRecipes - currentRecipesRemaining;
+            uiManager.DisplayLoss(currentDay, currentSugarBalance, recipesRuined, maxRecipes);
         }
     }
 

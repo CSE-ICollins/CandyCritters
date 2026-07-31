@@ -53,8 +53,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.7865598, y: 3.394833, z: 1.8421769}
-  m_Center: {x: -0.13324766, y: -0.56706357, z: -1.3257499}
+  m_Size: {x: 3.12485, y: 1.2945491, z: 1.8421768}
+  m_Center: {x: -0.46410754, y: 0.05996739, z: -1.3257765}
 --- !u!114 &-206934920521755852
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72,6 +72,7 @@ MonoBehaviour:
   health: 100
   damageColor: {r: 1, g: 0, b: 0, a: 1}
   damageFlashDuration: 0.15
+  stunColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   sugarProductionAmount: 0
   productionInterval: 0
   projectilePrefab: {fileID: 0}
@@ -81,6 +82,8 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 256
+  shootSound: {fileID: 0}
+  shootVolume: 0.5
 --- !u!1001 &1132312620901198127
 PrefabInstance:
   m_ObjectHideFlags: 0

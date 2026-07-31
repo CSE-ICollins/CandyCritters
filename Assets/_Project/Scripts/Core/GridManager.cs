@@ -1,13 +1,12 @@
 using UnityEngine;
 
-// A simple data container to hold information about each individual cell
 public class GridNode
 {
     public Vector3 worldPosition;
     public int row;
     public int column;
     public bool isOccupied;
-    public GameObject occupant; // Stores a reference to the defender sitting here
+    public GameObject occupant; 
 
     public GridNode(Vector3 position, int r, int c)
     {
@@ -21,8 +20,7 @@ public class GridNode
 
 public class GridManager : MonoBehaviour
 {
-    // --- SINGLETON PATTERN ---
-    // This allows other scripts (like WaveManager or PlacementManager) to find the grid instantly
+    
     public static GridManager Instance { get; private set; }
 
     [Header("Grid Layout Dimensions")]
@@ -30,7 +28,7 @@ public class GridManager : MonoBehaviour
     [SerializeField] private int columns = 16;
 
     
-    // Exposes the row and column counts to external scripts so WaveManager can read "GridHeight"
+    
     public int GridHeight => rows;
     public int GridWidth => columns;
 
@@ -44,12 +42,12 @@ public class GridManager : MonoBehaviour
     [Header("Visual Blueprint")]
     [SerializeField] private GameObject tilePrefab;
 
-    // The master 2D array data grid that other scripts can read
+    
     private GridNode[,] gridMatrix;
 
     private void Awake()
     {
-        // Setup the singleton instance on boot
+        
         if (Instance == null)
         {
             Instance = this;
@@ -115,7 +113,7 @@ public class GridManager : MonoBehaviour
         Debug.Log("Gameplay Logic Grid Matrix successfully generated!");
     }
 
-    // function to find a node by row/col coordinates
+    
     public GridNode GetNode(int row, int col)
     {
         if (row >= 0 && row < rows && col >= 0 && col < columns)

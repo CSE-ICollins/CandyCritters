@@ -15,7 +15,7 @@ public class UIGradient : BaseMeshEffect
         int count = vh.currentVertCount;
         if (count == 0) return;
 
-        // If the gradient hasn't been set up yet, provide a colorful fallback sequence
+        
         if (rainbowGradient == null || rainbowGradient.colorKeys.Length <= 1)
         {
             rainbowGradient = new Gradient();
@@ -35,7 +35,7 @@ public class UIGradient : BaseMeshEffect
         float minX = float.MaxValue;
         float maxX = float.MinValue;
 
-        // Step 1: Find horizontal bounds
+        
         for (int i = 0; i < count; i++)
         {
             vh.PopulateUIVertex(ref vertex, i);
@@ -45,7 +45,7 @@ public class UIGradient : BaseMeshEffect
 
         float width = maxX - minX;
 
-        // Step 2: Sample the 4-color gradient mathematically along the width
+        
         for (int i = 0; i < count; i++)
         {
             vh.PopulateUIVertex(ref vertex, i);
@@ -53,7 +53,7 @@ public class UIGradient : BaseMeshEffect
             
             float normalizedX = (vertex.position.x - minX) / (width == 0 ? 1f : width);
             
-            // Sample the exact color from your custom inspector sequence
+            
             vertex.color = rainbowGradient.Evaluate(normalizedX);
 
             vh.SetUIVertex(vertex, i);

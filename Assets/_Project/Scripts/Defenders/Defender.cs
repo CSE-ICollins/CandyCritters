@@ -37,14 +37,23 @@ public class Defender : MonoBehaviour
     [SerializeField] private float attackRange = 10f;
     [Tooltip("Set this to the 'Enemy' layer in the Inspector")]
     [SerializeField] private LayerMask enemyLayer;
+    
+    
+    [Tooltip("Audio clip to play when this defender shoots a projectile")]
+    [SerializeField] private AudioClip shootSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float shootVolume = 0.5f;
 
     public int AssignedRow { get; private set; }
     public int AssignedColumn { get; private set; }
     
     private float timer;
-    private bool isStunned = false;
+    private bool IsStunned = false;
 
-    // 3D Visual Tint components
+  
+    private Animator anim;
+
+  
     private List<Renderer> renderers = new List<Renderer>();
     private Dictionary<Material, Color> originalColors = new Dictionary<Material, Color>();
     private Coroutine flashCoroutine;
@@ -52,10 +61,10 @@ public class Defender : MonoBehaviour
 
     private void Awake()
     {
-        
+        anim = GetComponentInChildren<Animator>();
+
         renderers.AddRange(GetComponentsInChildren<Renderer>());
 
-        
         foreach (Renderer rend in renderers)
         {
             foreach (Material mat in rend.materials)
@@ -81,12 +90,10 @@ public class Defender : MonoBehaviour
 
     private void Update()
     {
-        // PAUSE ACTION: Skip timers, attacks, and generation while stunned
-        if (isStunned) return;
+        if (IsStunned) return;
 
         timer -= Time.deltaTime;
 
-        // --- GENERATOR LOGIC ---
         if (unitType == DefenderType.Generator)
         {
             if (timer <= 0f)
@@ -95,7 +102,6 @@ public class Defender : MonoBehaviour
                 timer = productionInterval;
             }
         }
-        // --- ATTACKER LOGIC ---
         else if (unitType == DefenderType.Attacker)
         {
             if (IsEnemyInLane())
@@ -109,7 +115,6 @@ public class Defender : MonoBehaviour
         }
     }
 
-    // --- STUN / DIZZY LOGIC ---
     public void ApplyStun(float duration)
     {
         if (stunCoroutine != null) StopCoroutine(stunCoroutine);
@@ -118,25 +123,32 @@ public class Defender : MonoBehaviour
 
     private IEnumerator StunRoutine(float duration)
     {
-        isStunned = true;
+        IsStunned = true;
 
-        // Apply stun tint color to all 3D materials
+        if (anim != null)
+        {
+            anim.SetBool("IsStunned", true);
+        }
+
         SetAllMaterialsColor(stunColor);
 
         yield return new WaitForSeconds(duration);
 
-        // Restore original colors and unfreeze defender actions
         ResetAllMaterialsColor();
-        isStunned = false;
+        IsStunned = false;
+
+        if (anim != null)
+        {
+            anim.SetBool("IsStunned", false);
+        }
     }
 
-    // --- DAMAGE LOGIC ---
     public void TakeDamage(int amount)
     {
         health -= amount;
         Debug.Log($"{unitName} took damage! Remaining Health: {health}");
 
-        if (!isStunned)
+        if (!IsStunned)
         {
             TriggerDamageFlash();
         }
@@ -170,13 +182,12 @@ public class Defender : MonoBehaviour
         SetAllMaterialsColor(damageColor);
         yield return new WaitForSeconds(damageFlashDuration);
         
-        if (!isStunned)
+        if (!IsStunned)
             ResetAllMaterialsColor();
         else
             SetAllMaterialsColor(stunColor);
     }
 
-    // Turn all materials to a target color
     private void SetAllMaterialsColor(Color color)
     {
         foreach (Renderer rend in renderers)
@@ -191,7 +202,6 @@ public class Defender : MonoBehaviour
         }
     }
 
-    // Reset all materials to their cached original colors
     private void ResetAllMaterialsColor()
     {
         foreach (Renderer rend in renderers)
@@ -217,9 +227,26 @@ public class Defender : MonoBehaviour
 
     private void Shoot()
     {
+        if (anim != null)
+        {
+            Debug.Log($"[Shooter] Attempting to trigger shoot on: {anim}");
+            anim.SetTrigger("Shoot");
+        }
+        else
+        {
+            Debug.Log($"[Defender] {unitName} has no Animator component to trigger shooting animation!");
+        }
+
         if (projectilePrefab != null && firePoint != null)
         {
             Instantiate(projectilePrefab, firePoint.position, firePoint.rotation);
+            if (anim != null) anim.Play("Shooting", 0, 0f);
+
+            
+            if (SoundFXManager.Instance != null && shootSound != null)
+            {
+                SoundFXManager.Instance.PlaySoundFXClip(shootSound, transform, shootVolume);
+            }
         }
         else
         {

@@ -108,6 +108,7 @@ MonoBehaviour:
   health: 50
   damageColor: {r: 1, g: 0, b: 0, a: 1}
   damageFlashDuration: 0.15
+  stunColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   sugarProductionAmount: 0
   productionInterval: 0
   projectilePrefab: {fileID: 0}
@@ -117,6 +118,8 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 256
+  shootSound: {fileID: 0}
+  shootVolume: 0.5
 --- !u!114 &-1467171050541391308
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -131,8 +134,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Sugarcane
   sugarCubePrefab: {fileID: 7785439866620788099, guid: feb2a3c253275cf44b710ce92aa9e29e, type: 3}
   generationInterval: 10
-  tossForceUp: 2
-  tossForceSide: 1
+  initialDelayVariance: 2
+  tossForceUp: 3
+  tossForceSide: 1.5
+  floorY: 0.7
 --- !u!65 &929346419148059394
 BoxCollider:
   m_ObjectHideFlags: 0

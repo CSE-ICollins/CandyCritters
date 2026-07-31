@@ -1,132 +1,133 @@
 using UnityEngine;
 using TMPro;
-using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
-    [Header("Master Canvas Overlays")]
-    [SerializeField] private GameObject victoryCanvas;
-    [SerializeField] private GameObject loseCanvas;
+    public static UIManager Instance { get; private set; }
+
+    [Header("HUD Displays")]
+    [SerializeField] private TextMeshProUGUI dayHUDText;
+
+    [Header("Pause Canvas UI")]
     [SerializeField] private GameObject pauseCanvas; 
 
-    [Header("Victory Summary Panel Text Elements")]
-    [SerializeField] private TextMeshProUGUI victoryDayText;
+    [Header("Victory Canvas UI")]
+    [SerializeField] private GameObject victoryCanvas;
+    [SerializeField] private TextMeshProUGUI victoryTitleText;
     [SerializeField] private TextMeshProUGUI victoryScoreText;
-    [SerializeField] private TextMeshProUGUI victoryRecipeText;
-    [SerializeField] private TextMeshProUGUI victoryMoneyText;
+    [SerializeField] private TextMeshProUGUI victoryRecipeStatsText;
 
-    [Header("Defeat Summary Panel Text Elements")]
-    [SerializeField] private TextMeshProUGUI defeatTitleOrBossText;
+    [Header("Defeat Canvas UI")]
+    [SerializeField] private GameObject defeatCanvas;
+    [SerializeField] private TextMeshProUGUI defeatDayFailedText;   
+    [SerializeField] private TextMeshProUGUI defeatFinalScoreText;  
+    [SerializeField] private TextMeshProUGUI defeatRecipesRuinedText; 
 
     private bool isPaused = false;
 
-    private void Start()
+    private void Awake()
     {
-        Time.timeScale = 1f;
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
 
-        if (victoryCanvas != null) victoryCanvas.SetActive(false);
-        if (loseCanvas != null) loseCanvas.SetActive(false);
-        if (pauseCanvas != null) pauseCanvas.SetActive(false); 
         
+        if (pauseCanvas != null) pauseCanvas.SetActive(false);
+        if (victoryCanvas != null) victoryCanvas.SetActive(false);
+        if (defeatCanvas != null) defeatCanvas.SetActive(false);
+
+        Time.timeScale = 1f;
         isPaused = false;
     }
 
-    private void Update()
+    
+    public void TogglePause()
     {
-        bool escPressed = false;
-        
-        #if ENABLE_INPUT_SYSTEM
-        if (UnityEngine.InputSystem.Keyboard.current != null)
-        {
-            escPressed = UnityEngine.InputSystem.Keyboard.current.escapeKey.wasPressedThisFrame || 
-                         UnityEngine.InputSystem.Keyboard.current.pKey.wasPressedThisFrame;
-        }
-        #else
-        escPressed = Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P);
-        #endif
-
-        if (escPressed)
-        {
-            if ((victoryCanvas != null && victoryCanvas.activeSelf) || (loseCanvas != null && loseCanvas.activeSelf)) 
-                return;
-
-            TogglePauseMenu();
-        }
-    }
-
-    public void TogglePauseMenu()
-    {
-        if (pauseCanvas == null) return;
-
         isPaused = !isPaused;
-        pauseCanvas.SetActive(isPaused);
+
+        if (pauseCanvas != null)
+        {
+            pauseCanvas.SetActive(isPaused);
+        }
 
         Time.timeScale = isPaused ? 0f : 1f;
+        PlacementManager.IsPlacementActive = !isPaused;
     }
 
-    public void DisplayVictory(int day, int score, int savedRecipes, int totalRecipes, int money)
+    public void ResumeGame()
     {
-        Time.timeScale = 0f; 
+        isPaused = false;
 
-        if (victoryCanvas != null)
+        if (pauseCanvas != null)
+        {
+            pauseCanvas.SetActive(false);
+        }
+
+        Time.timeScale = 1f;
+        PlacementManager.IsPlacementActive = true;
+    }
+
+    
+    public void UpdateHUDDayText(int currentDay)
+    {
+        if (dayHUDText != null)
+        {
+            dayHUDText.text = $"Day {currentDay}";
+        }
+    }
+
+    
+    public void DisplayVictory(int day, int score, int totalRecipesSaved)
+    {
+        if (victoryTitleText != null) 
+        {
+            victoryTitleText.text = $"DAY {day} COMPLETE!";
+        }
+            
+        if (victoryScoreText != null) 
+        {
+            victoryScoreText.text = $"FINAL SCORE: ${score}";
+        }
+            
+        if (victoryRecipeStatsText != null) 
+        {
+            
+            victoryRecipeStatsText.text = $"TOTAL RECIPES SOLD: {totalRecipesSaved}";
+        }
+
+        if (victoryCanvas != null) 
         {
             victoryCanvas.SetActive(true);
         }
 
-        if (victoryDayText != null) victoryDayText.text = $"DAY {day} COMPLETED!";
-        if (victoryScoreText != null) victoryScoreText.text = $"FINAL SCORE: {score}";
-        if (victoryRecipeText != null) victoryRecipeText.text = $"RECIPES CLEANED: {savedRecipes} / {totalRecipes}";
-        if (victoryMoneyText != null) victoryMoneyText.text = $"+${money} EARNED";
+        Time.timeScale = 0f;
     }
 
-    public void DisplayLoss(int failedDay)
+    public void DisplayLoss(int dayFailed, int finalScoreMoney, int recipesRuined, int maxRecipes)
     {
-        Time.timeScale = 0f; 
+        if (defeatDayFailedText != null) 
+        {
+            defeatDayFailedText.text = $"DAY FAILED: Day {dayFailed}";
+        }
 
-        if (loseCanvas != null)
+        if (defeatFinalScoreText != null) 
         {
-            loseCanvas.SetActive(true);
+            defeatFinalScoreText.text = $"FINAL SCORE: ${finalScoreMoney}";
+        }
 
-            if (defeatTitleOrBossText != null)
-            {
-                defeatTitleOrBossText.text = $"DAY {failedDay} FAILED\n\n\"DID NOT MEET QUOTA!\"";
-            }
-            
-            Debug.Log("SUCCESS: Lose Canvas populated with live failure details.");
-        }
-        else
+        if (defeatRecipesRuinedText != null) 
         {
-            Debug.LogError("CRITICAL ERROR: You triggered a Loss state, but the 'Lose Canvas' slot is MISSING in your UIManager script inspector!");
+            defeatRecipesRuinedText.text = $"RECIPES RUINED: {recipesRuined}/{maxRecipes}";
         }
-    }
 
-    public void RestartDay()
-    {
-        Time.timeScale = 1f; 
-        
-        string currentActiveSceneName = SceneManager.GetActiveScene().name;
+        if (defeatCanvas != null) 
+        {
+            defeatCanvas.SetActive(true);
+        }
 
-        if (LoadingScreenManager.Instance != null)
-        {
-            LoadingScreenManager.Instance.InitiateLoadSequence(currentActiveSceneName);
-        }
-        else
-        {
-            SceneManager.LoadScene(currentActiveSceneName);
-        }
-    }
-
-    public void LoadMainMenu()
-    {
-        Time.timeScale = 1f;
-        
-        if (LoadingScreenManager.Instance != null)
-        {
-            LoadingScreenManager.Instance.InitiateLoadSequence("Scene01_MainMenu");
-        }
-        else
-        {
-            SceneManager.LoadScene("Scene01_MainMenu");
-        }
+        Time.timeScale = 0f;
     }
 }

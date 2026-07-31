@@ -53,38 +53,33 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.5.2f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\_Project\Scripts\LoadingScreenUI.cs" />
     <Compile Include="Assets\_Project\Scripts\Enemies\BowlingIsopodAI.cs" />
     <Compile Include="Assets\_Project\Scripts\Defenders\Sugarcane.cs" />
     <Compile Include="Assets\_Project\Scripts\GameplayManager.cs" />
     <Compile Include="Assets\_Project\Scripts\SpinChildMesh.cs" />
-    <Compile Include="Assets\_Project\Scripts\DayCycleController.cs" />
     <Compile Include="Assets\_Project\Scripts\MenuToGameTest.cs" />
-    <Compile Include="Assets\_Project\Scripts\Managers\MatchRulesEvaluator.cs" />
     <Compile Include="Assets\_Project\Scripts\Enemies\CrocodileAI.cs" />
     <Compile Include="Assets\_Project\Scripts\LoadingScreenManager.cs" />
-    <Compile Include="Assets\_Project\Scripts\UI &amp; Menus\PauseMenuController.cs" />
     <Compile Include="Assets\_Project\Scripts\Projectile.cs" />
+    <Compile Include="Assets\_Project\Scripts\GummyColorRandomizer.cs" />
     <Compile Include="Assets\_Project\Scripts\Defenders\Defender.cs" />
     <Compile Include="Assets\_Project\Scripts\Managers\WaveManager.cs" />
     <Compile Include="Assets\_Project\Scripts\Core\GridManager.cs" />
+    <Compile Include="Assets\_Project\Scripts\Managers\SoundFXManager.cs" />
     <Compile Include="Assets\_Project\Scripts\Defenders\DefenderSelectorJar.cs" />
     <Compile Include="Assets\_Project\Scripts\Managers\MusicManager.cs" />
     <Compile Include="Assets\_Project\Scripts\GameplayHUDController.cs" />
     <Compile Include="Assets\_Project\Scripts\ProgressionLoopManager.cs" />
-    <Compile Include="Assets\_Project\Scripts\Defenders\DefenderStatusHandler.cs" />
-    <Compile Include="Assets\_Project\Scripts\Core\TacticalResourceSystem.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\_Project\Scripts\Managers\PersistentEconomy.cs" />
-    <Compile Include="Assets\_Project\Scripts\Enemies\AttackLogic.cs" />
-    <Compile Include="Assets\_Project\Scripts\Enemies\BossAI.cs" />
-    <Compile Include="Assets\_Project\Scripts\RecipeHealth.cs" />
     <Compile Include="Assets\_Project\Scripts\UI &amp; Menus\UIGradient.cs" />
-    <Compile Include="Assets\_Project\Scripts\ShopInventoryManager.cs" />
     <Compile Include="Assets\_Project\Scripts\UI &amp; Menus\UIManager.cs" />
+    <Compile Include="Assets\_Project\Scripts\FloatingRewardText.cs" />
     <Compile Include="Assets\_Project\Scripts\Core\PlacementManager.cs" />
+    <Compile Include="Assets\_Project\Scripts\Enemies\CritterHealth.cs" />
     <Compile Include="Assets\_Project\Scripts\Defenders\SugarCubeCollector.cs" />
     <Compile Include="Assets\_Project\Scripts\Managers\LevelProgressManager.cs" />
-    <Compile Include="Assets\_Project\Scripts\CandyDispenserLogic.cs" />
+    <Compile Include="Assets\_Project\Scripts\UIButtonSoundManager.cs" />
     <Compile Include="Assets\_Project\Scripts\MainMenuController.cs" />
   </ItemGroup>
   <ItemGroup>

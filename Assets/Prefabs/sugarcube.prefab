@@ -151,4 +151,6 @@ MonoBehaviour:
   pickupLayer:
     serializedVersion: 2
     m_Bits: 2048
-  lifeSpan: 5
+  lifeSpan: 10
+  floatingTextPrefab: {fileID: 6792990633930031640, guid: c668e5fc148e28e418a6b819d9086e5d, type: 3}
+  textOffset: {x: 0, y: 0.5, z: 0}

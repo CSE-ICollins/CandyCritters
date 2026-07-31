@@ -47,6 +47,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpinChildMesh
   spinAxis: {x: 0, y: 0, z: 1}
   spinSpeed: 720
+--- !u!1 &3597495977560051495
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5399335556742810729}
+  m_Layer: 8
+  m_Name: SpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5399335556742810729
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3597495977560051495}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.367, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2732418428089484306}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4857795275199710892
 GameObject:
   m_ObjectHideFlags: 0
@@ -57,11 +88,11 @@ GameObject:
   m_Component:
   - component: {fileID: 2732418428089484306}
   - component: {fileID: 5269817230323561911}
-  - component: {fileID: 6177218086329523310}
   - component: {fileID: 6847413859053303418}
+  - component: {fileID: 6993468295421535234}
   m_Layer: 8
   m_Name: IsopodParent
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -75,11 +106,12 @@ Transform:
   m_GameObject: {fileID: 4857795275199710892}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -2.692, y: 1.13, z: 1.98781}
+  m_LocalPosition: {x: -2.692, y: 2, z: 3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 430538711340986831}
+  - {fileID: 5399335556742810729}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!54 &5269817230323561911
@@ -109,27 +141,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!135 &6177218086329523310
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4857795275199710892}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.2
-  m_Center: {x: -0.3, y: 0.05, z: 0}
 --- !u!114 &6847413859053303418
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -142,17 +153,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 638ef680608999c4f97d84eff8c11764, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BowlingIsopodAI
-  maxHealth: 100
+  maxHealth: 50
   damageFlashColor: {r: 1, g: 0, b: 0, a: 1}
   flashDuration: 0.15
-  initialSpeed: 1
+  initialSpeed: 0.8
   speedMultiplierOnImpact: 0.6
   minimumSpeed: 0.1
-  stunDuration: 3
+  spawnYOffset: 0.1
+  useBoundaryXCheck: 1
+  boundaryLimitX: -6
+  stunDuration: 4
   maxStunTargets: 3
-  visualMeshContainer: {fileID: 0}
-  rollRotationMultiplier: 360
+  spinMeshScript: {fileID: 0}
   stunStatusFXCluster: {fileID: 0}
+  confettiPrefab: {fileID: 637571784318290461, guid: 12d311a5bb8a82349a4335932ef7275c, type: 3}
+  effectSpawnPoint: {fileID: 5399335556742810729}
+  confettiYOffset: 1
+  crocodileDeathSound: {fileID: 8300000, guid: cc25ad91460f5334697ea53ca30206cc, type: 3}
+  deathSoundVolume: 1
+--- !u!65 &6993468295421535234
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4857795275199710892}
+  m_Material: {fileID: 13400000, guid: 8501ab520063806488c471e91210a845, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 1025
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 4096
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5885575, y: 0.64801884, z: 0.41192174}
+  m_Center: {x: 0.29482567, y: 0.038628817, z: -0.029646516}
 --- !u!1001 &3618964349717853588
 PrefabInstance:
   m_ObjectHideFlags: 0

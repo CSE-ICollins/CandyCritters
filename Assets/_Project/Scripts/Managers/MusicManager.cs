@@ -15,7 +15,7 @@ public class MusicManager : MonoBehaviour
             transform.SetParent(null);
         }
 
-        // Singleton pattern implementation
+        
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
@@ -30,11 +30,11 @@ public class MusicManager : MonoBehaviour
             audioSource = GetComponent<AudioSource>();
         }
 
-        // Prevent scene 3D audio listeners from cutting off or changing music volume
+        
         if (audioSource != null)
         {
-            audioSource.spatialBlend = 0f; // Pure 2D sound
-            audioSource.ignoreListenerPause = true; // Plays even if Time.timeScale = 0 or listeners pause
+            audioSource.spatialBlend = 0f; 
+            audioSource.ignoreListenerPause = true;
         }
     }
 
@@ -50,7 +50,7 @@ public class MusicManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Keep playing if scene unloading momentarily disrupted playback
+        
         if (audioSource != null && !audioSource.isPlaying)
         {
             audioSource.Play();

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem; 
+using TMPro; 
 
 public class SugarCubeCollector : MonoBehaviour
 {
@@ -11,8 +12,18 @@ public class SugarCubeCollector : MonoBehaviour
     [SerializeField] private LayerMask pickupLayer;
 
     [Header("Auto-Collect Settings")]
-    [Tooltip("How many seconds the sugar stays on the board before auto-collecting")]
+    [Tooltip("Chance (0 to 1) for the sugar to auto-collect immediately upon spawning.")]
+    [Range(0f, 1f)]
+    [SerializeField] private float instantCollectChance = 0.2f;
+
+    [Tooltip("How many seconds the sugar stays on the board before auto-collecting if not picked up instantly or clicked")]
     [SerializeField] private float lifeSpan = 30f;
+
+    [Header("Floating Text Settings")]
+    [Tooltip("Drag your enemy floating text popup prefab here")]
+    [SerializeField] private GameObject floatingTextPrefab;
+    [Tooltip("Vertical offset above the cube where the text should appear")]
+    [SerializeField] private Vector3 textOffset = new Vector3(0f, 0.5f, 0f);
 
     private Camera mainCamera;
     private float age = 0f;
@@ -21,13 +32,20 @@ public class SugarCubeCollector : MonoBehaviour
     private void Start()
     {
         mainCamera = Camera.main;
+
+        
+        if (Random.value <= instantCollectChance)
+        {
+            Debug.Log("[SugarCube] Lucky spawn! Instantly auto-collecting sugar cube.");
+            Collect();
+        }
     }
 
     private void Update()
     {
         if (isCollected) return;
 
-        // Tick the lifetime clock forward
+        
         age += Time.deltaTime;
         if (age >= lifeSpan)
         {
@@ -36,14 +54,13 @@ public class SugarCubeCollector : MonoBehaviour
             return;
         }
 
-        //  Handle standard clicking via Pointer
+        
         if (Pointer.current != null && Pointer.current.press.wasPressedThisFrame)
         {
             Vector2 pointerPosition = Pointer.current.position.ReadValue();
             Ray ray = mainCamera.ScreenPointToRay(pointerPosition);
             RaycastHit hit;
 
-            // Adding pickupLayer ensures the Raycast filtered out Defenders/Grid entirely
             if (Physics.Raycast(ray, out hit, Mathf.Infinity, pickupLayer))
             {
                 if (hit.collider.gameObject == gameObject)
@@ -56,17 +73,31 @@ public class SugarCubeCollector : MonoBehaviour
 
     private void Collect()
     {
-        // Guard flag to prevent double-collection bugs
+        if (isCollected) return; 
         isCollected = true; 
 
         LevelProgressManager progressManager = Object.FindAnyObjectByType<LevelProgressManager>();
         if (progressManager != null)
         {
-            // Give the player their sugar
             progressManager.CollectPhysicalSugar(sugarValue);
         }
 
-        // Clean up the physical object
+        SpawnFloatingText();
+
         Destroy(gameObject); 
+    }
+
+    private void SpawnFloatingText()
+    {
+        if (floatingTextPrefab == null) return;
+
+        Vector3 spawnPosition = transform.position + textOffset;
+        GameObject textInstance = Instantiate(floatingTextPrefab, spawnPosition, Quaternion.identity);
+
+        TMP_Text tmpText = textInstance.GetComponentInChildren<TMP_Text>();
+        if (tmpText != null)
+        {
+            tmpText.text = $"+{sugarValue}";
+        }
     }
 }

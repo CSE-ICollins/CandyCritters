@@ -8,9 +8,9 @@ public class LoadingScreenManager : MonoBehaviour
 {
     public static LoadingScreenManager Instance { get; private set; }
 
-    [Header("UI Visual Elements (Only assign inside Scene00)")]
-    [SerializeField] private Slider loadingProgressBar;
-    [SerializeField] private TextMeshProUGUI progressTextPercent;
+    
+    private Slider loadingProgressBar;
+    private TextMeshProUGUI progressTextPercent;
 
     private static string targetSceneName = "Scene02_GameplayGrid"; 
     private bool isLoading = false;
@@ -29,9 +29,15 @@ public class LoadingScreenManager : MonoBehaviour
         }
     }
 
+    public void SetUIReferences(Slider progressBar, TextMeshProUGUI textPercent)
+    {
+        loadingProgressBar = progressBar;
+        progressTextPercent = textPercent;
+    }
+
     public void InitiateLoadSequence(string sceneNameToLoad)
     {
-        if (isLoading) return; // Prevent double trigger
+        if (isLoading) return; 
         
         targetSceneName = sceneNameToLoad;
         StartCoroutine(SwitchToLoadingSceneRoutine());
@@ -42,6 +48,8 @@ public class LoadingScreenManager : MonoBehaviour
         isLoading = true;
 
         
+        Time.timeScale = 1f;
+
         AsyncOperation loadLoadingScene = SceneManager.LoadSceneAsync("Scene00_LoadingScreen");
         
         while (!loadLoadingScene.isDone)
@@ -50,7 +58,6 @@ public class LoadingScreenManager : MonoBehaviour
         }
 
         
-        FindLoadingSceneUIElements();
         yield return StartCoroutine(LoadTargetSceneAsynchronously());
 
         isLoading = false;
@@ -58,16 +65,25 @@ public class LoadingScreenManager : MonoBehaviour
 
     private IEnumerator LoadTargetSceneAsynchronously()
     {
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSecondsRealtime(0.1f);
 
         AsyncOperation operation = SceneManager.LoadSceneAsync(targetSceneName);
+        
+        if (operation == null)
+        {
+            Debug.LogError($"[LoadingScreenManager] Failed to load scene: '{targetSceneName}'. Check your Build Settings!");
+            isLoading = false;
+            yield break;
+        }
+
         operation.allowSceneActivation = false; 
 
         float fakeProgress = 0f;
 
+        
         while (fakeProgress < 1f)
         {
-            fakeProgress += Time.deltaTime * 0.5f; 
+            fakeProgress += Time.unscaledDeltaTime * 0.8f; 
             float smoothProgress = Mathf.Clamp01(fakeProgress);
 
             if (loadingProgressBar != null)
@@ -83,17 +99,13 @@ public class LoadingScreenManager : MonoBehaviour
             yield return null; 
         }
 
-        while (operation.progress < 0.9f)
+        
+        while (operation.progress < 0.89f)
         {
             yield return null;
         }
 
+        
         operation.allowSceneActivation = true;
-    }
-
-    private void FindLoadingSceneUIElements()
-    {
-        loadingProgressBar = Object.FindAnyObjectByType<Slider>();
-        progressTextPercent = Object.FindAnyObjectByType<TextMeshProUGUI>();
     }
 }

@@ -6,8 +6,8 @@ public class MenuToGameTest : MonoBehaviour
     private void Start()
     {
         Debug.Log("MenuToGameTest: Starting game transition test...");
-       // Invoke("GoToGameplay", 2f);
-        Invoke("ForceLoadGameplay", 2f); // Reduced delay for quicker testing
+       
+        Invoke("ForceLoadGameplay", 2f);
     }
 
     private void ForceLoadGameplay()

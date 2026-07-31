@@ -1,10 +1,21 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem; 
 
 public class PlacementManager : MonoBehaviour
 {
+    
+    public static event Action<GameObject> OnDefenderPlaced;
+
     [Header("References")]
     [SerializeField] private GridManager gridManager;
+
+    [Header("Audio Settings")]
+    [Tooltip("Sound played when a defender is successfully placed on the grid")]
+    [SerializeField] private AudioClip placementSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float placementVolume = 0.7f;
 
     [Header("Current Selection")]
     private GameObject activeDefenderPrefab; 
@@ -14,27 +25,34 @@ public class PlacementManager : MonoBehaviour
     [SerializeField] private Vector3 rotationCorrection = new Vector3(-90f, 0f, 0f);
 
     [Header("Hover Highlight Settings")]
-    [SerializeField] private Color highlightColor = new Color(0f, 0.5f, 1f, 0.4f);
+    [Tooltip("Opacity tone for the entire row")]
+    [SerializeField] private Color laneHighlightColor = new Color(0f, 0.5f, 1f, 0.2f);
+    
+    [Tooltip("Higher opacity tone for the specific tile under the cursor")]
+    [SerializeField] private Color hoveredTileColor = new Color(0f, 0.5f, 1f, 0.7f);
 
     [Header("Layer Mask Settings")]
-    [SerializeField] private LayerMask ignoreLayers;
+    [Tooltip("Raycast will IGNORE EVERYTHING except this specific tile layer!")]
+    [SerializeField] private LayerMask tileLayer;
 
     public static bool IsPlacementActive = true; 
 
-    private MeshRenderer lastHoveredRenderer;
+    
+    private List<MeshRenderer> activeHoveredRenderers = new List<MeshRenderer>();
+    private int lastHoveredRow = -1;
     private int raycastMask;
 
     private void Awake()
     {
-        // Ignore the "onBoard" layer automatically
-        int onBoardLayer = LayerMask.NameToLayer("onBoard");
-        if (onBoardLayer != -1)
+        
+        if (tileLayer.value != 0)
         {
-            raycastMask = ~(1 << onBoardLayer);
+            raycastMask = tileLayer.value;
         }
         else
         {
-            raycastMask = ~0; // Default to all layers if "onBoard" doesn't exist
+            Debug.LogWarning("[PlacementManager] 'Tile Layer' is not set in the Inspector! Defaulting to hit all layers.");
+            raycastMask = ~0;
         }
     }
 
@@ -63,7 +81,7 @@ public class PlacementManager : MonoBehaviour
 
     public void SetSelectedDefender(GameObject defenderPrefab, int cost)
     {
-        DefenderSelectorJar[] allJars = Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
+        DefenderSelectorJar[] allJars = UnityEngine.Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
         foreach (var jar in allJars)
         {
             jar.ResetHighlight();
@@ -85,33 +103,97 @@ public class PlacementManager : MonoBehaviour
         {
             if (hit.collider.gameObject.name.Contains("GridTileVisual"))
             {
-                MeshRenderer meshRen = hit.collider.GetComponent<MeshRenderer>();
-                if (meshRen != null)
+                Vector3 tileWorldPos = hit.collider.transform.position;
+                GridNode hoveredNode = FindClosestNodeToPosition(tileWorldPos);
+                MeshRenderer currentTileRenderer = hit.collider.GetComponent<MeshRenderer>();
+
+                if (hoveredNode != null)
                 {
-                    if (lastHoveredRenderer != meshRen)
+                    
+                    if (hoveredNode.row != lastHoveredRow)
                     {
                         ResetLastHovered();
+                        lastHoveredRow = hoveredNode.row;
+                        HighlightRow(hoveredNode.row, currentTileRenderer);
+                    }
+                    else
+                    {
                         
-                        lastHoveredRenderer = meshRen;
-                        
-                        meshRen.enabled = true; 
-                        meshRen.material.color = highlightColor;
+                        UpdateTileOpacities(currentTileRenderer);
                     }
                     return;
                 }
             }
         }
 
+        
         ResetLastHovered();
+    }
+
+    private void HighlightRow(int targetRow, MeshRenderer activeTileRenderer)
+    {
+        if (gridManager == null) return;
+
+        
+        for (int c = 0; c < 16; c++)
+        {
+            GridNode node = gridManager.GetNode(targetRow, c);
+            if (node != null)
+            {
+                
+                Collider[] hits = Physics.OverlapSphere(node.worldPosition, 0.15f, raycastMask);
+                
+                foreach (Collider col in hits)
+                {
+                    if (col.gameObject.name.Contains("GridTileVisual"))
+                    {
+                        MeshRenderer meshRen = col.GetComponent<MeshRenderer>();
+                        if (meshRen != null)
+                        {
+                            meshRen.enabled = true;
+                            activeHoveredRenderers.Add(meshRen);
+                        }
+                    }
+                }
+            }
+        }
+
+        
+        UpdateTileOpacities(activeTileRenderer);
+    }
+
+    private void UpdateTileOpacities(MeshRenderer activeTileRenderer)
+    {
+        foreach (MeshRenderer meshRen in activeHoveredRenderers)
+        {
+            if (meshRen == null) continue;
+
+            
+            if (meshRen == activeTileRenderer)
+            {
+                meshRen.material.color = hoveredTileColor;
+            }
+            else
+            {
+                meshRen.material.color = laneHighlightColor;
+            }
+        }
     }
 
     private void ResetLastHovered()
     {
-        if (lastHoveredRenderer != null)
+        if (activeHoveredRenderers.Count > 0)
         {
-            lastHoveredRenderer.enabled = false; 
-            lastHoveredRenderer = null;
+            foreach (MeshRenderer meshRen in activeHoveredRenderers)
+            {
+                if (meshRen != null)
+                {
+                    meshRen.enabled = false;
+                }
+            }
+            activeHoveredRenderers.Clear();
         }
+        lastHoveredRow = -1;
     }
 
     private void TryPlaceDefender()
@@ -137,7 +219,7 @@ public class PlacementManager : MonoBehaviour
                         return;
                     }
 
-                    LevelProgressManager progressManager = Object.FindAnyObjectByType<LevelProgressManager>();
+                    LevelProgressManager progressManager = UnityEngine.Object.FindAnyObjectByType<LevelProgressManager>();
                     if (progressManager != null)
                     {
                         int currentSugar = PlayerPrefs.GetInt("SavedSugarBalance", 200);
@@ -155,14 +237,20 @@ public class PlacementManager : MonoBehaviour
                     GameObject newDefender = Instantiate(activeDefenderPrefab, spawnPos, finalRotation);
                     newDefender.transform.SetParent(this.transform, true);
 
-                    // Notify base Defender script
+                    
+                    if (SoundFXManager.Instance != null && placementSound != null)
+                    {
+                        SoundFXManager.Instance.PlaySoundFXClip(placementSound, newDefender.transform, placementVolume);
+                    }
+
+                    
                     Defender defenderScript = newDefender.GetComponent<Defender>();
                     if (defenderScript != null)
                     {
                         defenderScript.SetupPlacement(targetNode.row, targetNode.column);
                     }
 
-                    // Notify ANY attached script (e.g. Sugarcane/SugarProducer) that placement is complete
+                    
                     newDefender.SendMessage("OnDefenderPlaced", SendMessageOptions.DontRequireReceiver);
 
                     targetNode.isOccupied = true;
@@ -174,7 +262,13 @@ public class PlacementManager : MonoBehaviour
                         Debug.Log($"[PlacementManager] Placed {activeDefenderPrefab.name}! Deducted {activeDefenderCost} sugar.");
                     }
 
+                    
+                    GameObject placedPrefab = activeDefenderPrefab;
+
                     DeselectCurrentDefender();
+
+                    
+                    OnDefenderPlaced?.Invoke(placedPrefab);
                 }
             }
         }
@@ -185,11 +279,13 @@ public class PlacementManager : MonoBehaviour
         activeDefenderPrefab = null;
         activeDefenderCost = 0;
 
-        DefenderSelectorJar[] allJars = Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
+        DefenderSelectorJar[] allJars = UnityEngine.Object.FindObjectsByType<DefenderSelectorJar>(FindObjectsInactive.Exclude);
         foreach (var jar in allJars)
         {
             jar.ResetHighlight();
         }
+
+        ResetLastHovered();
         
         Debug.Log("[PlacementManager] Defender placed. Selection cleared.");
     }

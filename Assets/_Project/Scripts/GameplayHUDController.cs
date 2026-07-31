@@ -12,34 +12,31 @@ public class GameplayHUDController : MonoBehaviour
 
     [Header("Counter Text References")]
     [SerializeField] private TextMeshProUGUI moneyText;
-    [SerializeField] private TextMeshProUGUI ruinedRecipesText;
 
-    [Header("Pause Menu UI")]
+    [Header("UI Panels")]
     [SerializeField] private GameObject pauseCanvas; 
+    [SerializeField] private GameObject dayCompletePanel; 
 
     private bool isPaused = false;
 
     private void Start()
     {
         timeRemaining = dayDurationISeconds;
+
         if (timerSlider != null)
         {
             timerSlider.maxValue = dayDurationISeconds;
             timerSlider.value = dayDurationISeconds;
         }
         
-        // Ensure Pause Menu is closed at start
-        if (pauseCanvas != null)
-        {
-            pauseCanvas.SetActive(false);
-        }
+        if (pauseCanvas != null) pauseCanvas.SetActive(false);
+        if (dayCompletePanel != null) dayCompletePanel.SetActive(false);
 
         Invoke(nameof(UpdateHUDVisuals), 0.1f); 
     }
 
     private void Update()
     {
-        
         if (timeRemaining > 0)
         {
             timeRemaining -= Time.deltaTime;
@@ -48,11 +45,31 @@ public class GameplayHUDController : MonoBehaviour
                 timerSlider.value = timeRemaining;
             }
         }
+        else if (timeRemaining <= 0 && dayCompletePanel != null && !dayCompletePanel.activeSelf)
+        {
+            dayCompletePanel.SetActive(true);
+        }
 
-        // 2. Hotkey for Pause Menu (ESC or P key)
         if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P))
         {
             TogglePause();
+        }
+    }
+
+    public void OnNextDayButtonClicked()
+    {
+        if (ProgressionLoopManager.Instance != null)
+        {
+            ProgressionLoopManager.Instance.AdvanceDay();
+        }
+
+        if (LoadingScreenManager.Instance != null)
+        {
+            LoadingScreenManager.Instance.InitiateLoadSequence("Scene02_GameplayGrid");
+        }
+        else
+        {
+            Debug.LogError("[GameplayHUDController] LoadingScreenManager instance not found!");
         }
     }
 
@@ -60,54 +77,33 @@ public class GameplayHUDController : MonoBehaviour
     {
         if (ProgressionLoopManager.Instance != null)
         {
-            dayText.text = "Day " + ProgressionLoopManager.Instance.GetCurrentDay().ToString("D3");
-            moneyText.text = "$" + ProgressionLoopManager.Instance.GetMoney().ToString("D3");
-            ruinedRecipesText.text = ProgressionLoopManager.Instance.GetRuinedRecipes() + " / 5";
-        }
-        else
-        {
-            dayText.text = "Day 001";
-            moneyText.text = "$000";
-            ruinedRecipesText.text = "0 / 5";
-            Debug.LogWarning("hud waiting for progression loop manager to load from main menu...");
+            
+            if (dayText != null) 
+                dayText.text = $"Day {ProgressionLoopManager.Instance.GetCurrentDay()}";
+
+            
+            if (moneyText != null) 
+                moneyText.text = ProgressionLoopManager.Instance.GetFormattedMoney();
         }
     }
-
-    // Call this to reset the visual timer bar when a new Day actually starts
-    public void ResetDayTimer()
-    {
-        timeRemaining = dayDurationISeconds;
-        if (timerSlider != null)
-        {
-            timerSlider.value = dayDurationISeconds;
-        }
-    }
-
-    // --- PAUSE MENU LOGIC ---
 
     public void TogglePause()
     {
-        if (isPaused)
-        {
-            ResumeGame();
-        }
-        else
-        {
-            PauseGame();
-        }
+        if (isPaused) ResumeGame();
+        else PauseGame();
     }
 
     public void PauseGame()
     {
         isPaused = true;
         if (pauseCanvas != null) pauseCanvas.SetActive(true);
-        Time.timeScale = 0f; // Freeze physics, movement & spawns
+        Time.timeScale = 0f;
     }
 
     public void ResumeGame()
     {
         isPaused = false;
         if (pauseCanvas != null) pauseCanvas.SetActive(false);
-        Time.timeScale = 1f; // Resume normal speed
+        Time.timeScale = 1f;
     }
 }

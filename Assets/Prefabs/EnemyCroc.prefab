@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1928592233011156794
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3171371607741594661}
+  m_Layer: 8
+  m_Name: SpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3171371607741594661
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1928592233011156794}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.25, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3492101779744657240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6039745412163157803
 GameObject:
   m_ObjectHideFlags: 0
@@ -12,9 +43,10 @@ GameObject:
   - component: {fileID: 8196201129614016253}
   - component: {fileID: 3924109536060169385}
   - component: {fileID: 6769019485745836577}
+  - component: {fileID: -7275278987285726487}
   m_Layer: 8
   m_Name: EnemyCroc
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33,6 +65,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8326309052119304737}
+  - {fileID: 3171371607741594661}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!54 &8196201129614016253
@@ -95,7 +128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: afe226df11ea4db4ab7ff69627ce8a93, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GummyBatAI
-  movementSpeed: 0.2
+  movementSpeed: 0.5
   moveDirection: {x: -1, y: 0, z: 0}
   maxHealth: 100
   attackDamage: 15
@@ -104,9 +137,33 @@ MonoBehaviour:
   defenderLayer:
     serializedVersion: 2
     m_Bits: 513
+  killRewardSugar: 25
+  dropChancePercentage: 67
+  floatingTextPrefab: {fileID: 6792990633930031640, guid: c668e5fc148e28e418a6b819d9086e5d, type: 3}
+  textSpawnYOffset: 1
+  crocodileDeathSound: {fileID: 8300000, guid: cc25ad91460f5334697ea53ca30206cc, type: 3}
+  deathSoundVolume: 1
   boundaryLimit: -6
   tintColor: {r: 1, g: 0.2, b: 0.2, a: 0.4392157}
   flashDuration: 0.1
+  confettiPrefab: {fileID: 637571784318290461, guid: 12d311a5bb8a82349a4335932ef7275c, type: 3}
+  effectSpawnPoint: {fileID: 3171371607741594661}
+  confettiYOffset: 1
+  confettiLifetime: 1
+--- !u!114 &-7275278987285726487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6039745412163157803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cab4276891cc9bd4d96d3cfb0315de2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CritterHealth
+  confettiExplosionPrefab: {fileID: 428279197700166243, guid: acaa1cb77746d3742bdc5f9e69265f61, type: 3}
+  effectSpawnPoint: {fileID: 3171371607741594661}
 --- !u!1001 &8360445120491662794
 PrefabInstance:
   m_ObjectHideFlags: 0
